@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-19",
+  "lastUpdated": "2026-11-21",
   "cinemas": {
     "fox": {
       "name": "Fox Theatre",
@@ -94,13 +94,6 @@
       "showtimes": [
         {
           "c": "hotdocs",
-          "dt": "2026-11-20",
-          "tm": "11:45",
-          "id": "644536",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644536~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        },
-        {
-          "c": "hotdocs",
           "dt": "2026-12-22",
           "tm": "06:30",
           "id": "644536",
@@ -157,19 +150,6 @@
           "tm": "06:30",
           "id": "650668",
           "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650668~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
-      "title": "Warren Miller&#8217;s DAYS OFF",
-      "description": "This fall, drop in on Warren Miller’s 77th film, Days Off. Follow host Katie Burrell as the world’s best athletes show you what they do on their days off—no agenda, no competition, just pure, unscripted joy. Embark on a global journey from heli-drops in Alaska and high-alpine mountaineering in Chamonix to the legendary powder of ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/09/screen_shot_2026-09-18_at_11.43.27_am_thumb.png",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-11-19",
-          "url": "https://www.foxtheatre.ca/movies/warren-millers-days-off/"
         }
       ]
     },
@@ -308,75 +288,18 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-11-19",
-          "tm": "15:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-20",
-          "tm": "15:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-21",
-          "tm": "15:30"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-11-22",
-          "tm": "15:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-23",
-          "tm": "15:30"
+          "tm": "21:00"
         },
         {
           "c": "kingsway",
           "dt": "2026-11-24",
-          "tm": "15:30"
+          "tm": "21:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-25",
-          "tm": "15:30"
-        }
-      ]
-    },
-    {
-      "title": "Waterwalker - 4K Restoration with Rebecca Mason",
-      "description": "",
-      "poster": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-30",
-          "tm": "06:45",
-          "id": "644522",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644522~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
-      "title": "Wattstax",
-      "description": "Documentary covering a Stax Records-sponsored all-day concert at the 1972 Watts Summer Festival with performances by Stax Records artists such as Isaac Hayes, Rufus Thomas, The Staples Singers, and more.",
-      "poster": "https://image.tmdb.org/t/p/w500/gVPZCtlPDLTyEk4rDY1O7mXjqYv.jpg",
-      "director": "Mel Stuart",
-      "year": "1973",
-      "runtime": "103 min",
-      "rating": "R",
-      "genres": [
-        "Music",
-        "Documentary"
-      ],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-11-20",
-          "tm": "14:30",
-          "id": "661659",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661659~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
+          "dt": "2026-11-27",
+          "tm": "21:00"
         }
       ]
     },
@@ -570,21 +493,6 @@
       "showtimes": [
         {
           "c": "fox",
-          "dt": "2026-11-20",
-          "url": "https://www.foxtheatre.ca/movies/wildwood/"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "21:35"
-        },
-        {
-          "c": "fox",
           "dt": "2026-11-21",
           "url": "https://www.foxtheatre.ca/movies/wildwood/"
         },
@@ -712,21 +620,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "19:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-21",
           "tm": "01:00"
         },
@@ -814,45 +707,6 @@
           "c": "carlton",
           "dt": "2026-11-26",
           "tm": "21:40"
-        }
-      ]
-    },
-    {
-      "title": "De Gaulle: Résistance",
-      "description": "June, 1940. France collapses and signs the armistice. In the midst of the chaos, one man refuses to give up. Alone against the odds, this unknown general flees to London to save what remains of freedom. Without an army, without backing, without hope. But with one irrational conviction – France, his France, has not laid ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/10/tmdb-4ri8ko5i7ldqis3807kxn6awqes_thumb.jpg",
-      "director": "Antonin Baudry",
-      "year": "2026",
-      "runtime": "160 min",
-      "genres": [
-        "History",
-        "Drama"
-      ],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-11-19",
-          "url": "https://www.foxtheatre.ca/movies/de-gaulle-resistance/"
-        }
-      ]
-    },
-    {
-      "title": "A Talent for Murder",
-      "description": "Starring Oscar winner Helen Mirren as the iconic author Patricia Highsmith, known for her novel &#8220;The Talented Mr. Ripley&#8221; alongside Alden Ehrenreich (&#8220;Weapons&#8221;) a youthful literary agent who will have to go into some sinister places to get what he wants. Set in the Swiss Alps in 1995, after the mysterious disaperance of a coworker, ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/10/a_talent_for_murder_tmdb-mstdpknkgsgfvvfvdfzemnkcyw2_thumb.jpg",
-      "director": "Anton Corbijn",
-      "year": "2026",
-      "runtime": "106 min",
-      "rating": "R",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-11-19",
-          "url": "https://www.foxtheatre.ca/movies/a-talent-for-murder/"
         }
       ]
     },
@@ -987,51 +841,6 @@
       ]
     },
     {
-      "title": "The Cat in the Hat",
-      "description": "Two bored children have their lives turned upside down when a talking cat comes to visit them.",
-      "poster": "https://image.tmdb.org/t/p/w500/uYYLz67e5xEQMsY858VSSCDsLU6.jpg",
-      "director": "Bo Welch",
-      "year": "2003",
-      "runtime": "82 min",
-      "rating": "PG",
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Family",
-        "Comedy"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "18:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "21:30"
-        }
-      ]
-    },
-    {
-      "title": "The Zone: Blade Runner 2049",
-      "description": "From Oscar-nominated director Denis Villeneuve (“Dune Part 1 &#038; 2”) comes “Blade Runner 2049,” the much-anticipated sequel to the acclaimed sci-fi film “Blade Runner”! Three decades after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what’s left of society into ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/10/blade_runner_2049_tmdb-gajva2l0rpykewjzgflbxcavbe5_thumb.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-11-20",
-          "url": "https://www.foxtheatre.ca/movies/the-zone-blade-runner-2049/"
-        }
-      ]
-    },
-    {
       "title": "The Only Living Pickpocket in New York",
       "description": "Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily canceled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a ...",
       "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/10/the_only_living_pickpocket_in_new_york_tmdb-pndb9va2aepqe9ufhkadit8nus9_thumb.jpg",
@@ -1044,11 +853,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-11-20",
-          "url": "https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-york/"
-        },
         {
           "c": "fox",
           "dt": "2026-11-23",
@@ -1080,11 +884,6 @@
         "History"
       ],
       "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-11-20",
-          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
-        },
         {
           "c": "fox",
           "dt": "2026-11-21",
@@ -1158,47 +957,6 @@
         "War"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "paradise",
-          "dt": "2026-11-20",
-          "tm": "15:30",
-          "id": "698577",
-          "url": "https://paradiseonbloor.com/purchase/698577/"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "18:55"
-        },
-        {
-          "c": "paradise",
-          "dt": "2026-11-20",
-          "tm": "19:00",
-          "id": "698573",
-          "url": "https://paradiseonbloor.com/purchase/698573/"
-        },
-        {
-          "c": "paradise",
-          "dt": "2026-11-20",
-          "tm": "21:45",
-          "id": "698575",
-          "url": "https://paradiseonbloor.com/purchase/698575/"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-21",
@@ -1418,35 +1176,6 @@
       ]
     },
     {
-      "title": "The Mosquito Bowl",
-      "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
-      "poster": "https://image.tmdb.org/t/p/w500/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
-      "director": "Peter Berg",
-      "year": "2026",
-      "genres": [
-        "History",
-        "Drama",
-        "War"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "18:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "21:40"
-        }
-      ]
-    },
-    {
       "title": "Ten Short Films Festival",
       "description": "Line-up:Anita Louise &#038; the Wild Women (12:36) | Forget Me Not (7:00) | Cartouche (15:00) | Les Enfant La ont Peur (14:10) | November (7:00) | Tea Cup (17:15) | Mise En Place (6:24) | Cocoon (5:00) | Stitches (12:00) | Good Nose (6:30)With Filmmaker Q&#038;A",
       "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/11/tenshortfilmsfoxlist2026.jpg",
@@ -1456,37 +1185,6 @@
           "c": "fox",
           "dt": "2026-11-22",
           "url": "https://www.foxtheatre.ca/movies/ten-short-films-festival/"
-        }
-      ]
-    },
-    {
-      "title": "Twilight: Eclipse (2010)",
-      "description": "",
-      "poster": "https://image.tmdb.org/t/p/w500/dK4Gi1UdMiHzHc7r7CZQG4IQ9Sr.jpg",
-      "director": "Michael Friedman",
-      "year": "2010",
-      "runtime": "1 min",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Drama",
-        "Romance"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "18:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "21:35"
         }
       ]
     },
@@ -1567,97 +1265,9 @@
       "showtimes": [
         {
           "c": "revue",
-          "dt": "2026-11-20",
-          "tm": "18:30",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-lalka/"
-        },
-        {
-          "c": "revue",
           "dt": "2026-11-22",
           "tm": "12:00",
           "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-lalka/"
-        }
-      ]
-    },
-    {
-      "title": "EKRAN Toronto Polish Film Festival",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/images_(19).jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-19",
-          "tm": "12:00",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival/"
-        },
-        {
-          "c": "revue",
-          "dt": "2026-11-19",
-          "tm": "15:30",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival/"
-        },
-        {
-          "c": "revue",
-          "dt": "2026-11-20",
-          "tm": "12:00",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival/"
-        }
-      ]
-    },
-    {
-      "title": "EKRAN Toronto Polish Film Festival: ERUPCIA",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/erupcja_tmdb-1omiyrpkzvu5ymwbpbtwdqhzsu1-768x1152.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-19",
-          "tm": "21:00",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-erupcia/"
-        }
-      ]
-    },
-    {
-      "title": "EKRAN Toronto Polish Film Festival: OUR REVOLUTION (Nasza rewolucja)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/nasza_rewolucja_tmdb-xky9qtcumqxjqcv0kzx3jim5c90-768x1093.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-19",
-          "tm": "18:30",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-our-revolution-nasza-rewolucja/"
-        }
-      ]
-    },
-    {
-      "title": "EKRAN Toronto Polish Film Festival: Dzień Dziecka księdza Jana Kaczkowskiego",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/event66415.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-19",
-          "tm": "15:30",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-dzien-dziecka-ksiedza-jana-kaczkowskiego/"
-        }
-      ]
-    },
-    {
-      "title": "EKRAN Toronto Polish Film Festival: The Passenger Andrzej Munk (Pasażer Andrzej Munk)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/event66155-768x432.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-19",
-          "tm": "12:00",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-the-passenger-andrzej-munk-pasazer-andrzej-munk/"
         }
       ]
     },
@@ -1829,20 +1439,6 @@
           "c": "fox",
           "dt": "2026-12-05",
           "url": "https://www.foxtheatre.ca/movies/northern-frights-black-christmas-w-art-hindle/"
-        }
-      ]
-    },
-    {
-      "title": "EKRAN Toronto Polish Film Festival: HEEL (Dobry chłopiec)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/good_boy_tmdb-6ayl4pu29o2wxupzzao56gvqs5r-768x432.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-20",
-          "tm": "15:30",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-heel-dobry-chlopiec/"
         }
       ]
     },
@@ -2399,36 +1995,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "19:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "21:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "19:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "21:50"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-21",
           "tm": "01:00"
         },
@@ -2547,36 +2113,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "21:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "21:45"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-21",
@@ -2701,36 +2237,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "19:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "21:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "21:55"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-21",
           "tm": "01:00"
         },
@@ -2838,59 +2344,6 @@
           "c": "carlton",
           "dt": "2026-11-26",
           "tm": "21:55"
-        }
-      ]
-    },
-    {
-      "title": "Drive (2011)",
-      "description": "In frontline Kharkiv, friends find abandoned cars in a war-shut mall and turn racing into an escape. As social media fuels underground bets and two friends fall for the same girl, speed, love, and loyalty collide.",
-      "poster": "https://image.tmdb.org/t/p/w500/s9syckECnUYhKePQ1A0DC0mFVZ9.jpg",
-      "director": "Artem Lytvynenko",
-      "year": "2026",
-      "runtime": "115 min",
-      "genres": [
-        "Romance",
-        "Thriller"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "18:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "21:40"
-        }
-      ]
-    },
-    {
-      "title": "Drummer Boy",
-      "description": "Two brothers they find themselves on opposite sides of the American Revolutionary War.",
-      "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
-      "director": "Ben Smallbone",
-      "year": "2026",
-      "genres": [
-        "War",
-        "Romance",
-        "Music"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "21:30"
         }
       ]
     },
@@ -2907,26 +2360,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-19",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-21",
           "tm": "01:00"
         },
@@ -2954,34 +2387,6 @@
           "c": "carlton",
           "dt": "2026-11-23",
           "tm": "18:30"
-        }
-      ]
-    },
-    {
-      "title": "EKRAN Toronto Polish Film Festival: HOT SPOT",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/hot_spot_tmdb-42egzt6e4ciedreo4xc31dkygja-768x1152.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-20",
-          "tm": "21:30",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-hot-spot/"
-        }
-      ]
-    },
-    {
-      "title": "EKRAN Toronto Polish Film Festival: DOUBLE TROUBLE  (Kumotry)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/kumotry_tmdb-cwh1sd2qa3uwz4es1qr4ceqp6sr-768x1151.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-20",
-          "tm": "12:00",
-          "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-double-trouble-kumotry/"
         }
       ]
     },
@@ -3027,24 +2432,6 @@
       ]
     },
     {
-      "title": "Don't Come Upstairs",
-      "description": "A filmmaker explores his family's 30-year hidden secret through home videos, despite risks to everyone's safety. Based on Mike Lobel's investigation into what his parents kept from him and his siblings.",
-      "poster": "https://image.tmdb.org/t/p/w500/u8gziRzsFSTrs5ng2sQRX6hT4zk.jpg",
-      "year": "2025",
-      "genres": [
-        "Documentary"
-      ],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-16",
-          "tm": "12:00",
-          "id": "669082",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=669082~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
       "title": "Twilight: Breaking Dawn - Part 1 (2011)",
       "description": "",
       "poster": "https://image.tmdb.org/t/p/w500/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
@@ -3056,21 +2443,6 @@
         "Romance"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "18:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "21:30"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-21",
@@ -3197,26 +2569,6 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-11-19",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-19",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-20",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-20",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-11-21",
           "tm": "15:00"
         },
@@ -3264,46 +2616,25 @@
           "c": "kingsway",
           "dt": "2026-11-25",
           "tm": "19:00"
-        }
-      ]
-    },
-    {
-      "title": "The Bicycle Thieves",
-      "description": "",
-      "poster": "https://image.tmdb.org/t/p/w500/iPdVqIpmR3bRvOQJPrn4pr2KR3q.jpg",
-      "year": "1948",
-      "genres": [
-        "Drama"
-      ],
-      "showtimes": [
+        },
         {
           "c": "kingsway",
-          "dt": "2026-11-20",
+          "dt": "2026-11-26",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-20",
+          "dt": "2026-11-26",
           "tm": "19:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-22",
+          "dt": "2026-11-27",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-22",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-24",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-24",
+          "dt": "2026-11-27",
           "tm": "19:00"
         }
       ]
@@ -3323,32 +2654,32 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-11-20",
+          "dt": "2026-11-21",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-20",
+          "dt": "2026-11-21",
           "tm": "19:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-22",
+          "dt": "2026-11-23",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-22",
+          "dt": "2026-11-23",
           "tm": "19:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-24",
+          "dt": "2026-11-25",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-24",
+          "dt": "2026-11-25",
           "tm": "19:00"
         }
       ]
@@ -3366,12 +2697,12 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-11-19",
+          "dt": "2026-11-23",
           "tm": "20:45"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-23",
+          "dt": "2026-11-26",
           "tm": "20:45"
         }
       ]
@@ -3489,35 +2820,6 @@
           "dt": "2026-11-22",
           "tm": "12:00",
           "url": "https://revuecinema.ca/films/ekran-toronto-polish-film-festival-psoty/"
-        }
-      ]
-    },
-    {
-      "title": "Good for Nothing",
-      "description": "A young English woman is immigrating to her uncle's ranch - but is kidnapped on the way by a rugged outlaw who discovers a problem he never knew he had - leading them on a wild ride across the West.",
-      "poster": "https://image.tmdb.org/t/p/w500/igexAoB6ATGcFm2IyluA5uhsc3A.jpg",
-      "director": "Mike Wallis",
-      "year": "2011",
-      "runtime": "92 min",
-      "rating": "R",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "showtimes": [
-        {
-          "c": "paradise",
-          "dt": "2026-11-19",
-          "tm": "18:00",
-          "id": "690538",
-          "url": "https://paradiseonbloor.com/purchase/690538/"
-        },
-        {
-          "c": "paradise",
-          "dt": "2026-11-19",
-          "tm": "20:45",
-          "id": "690539",
-          "url": "https://paradiseonbloor.com/purchase/690539/"
         }
       ]
     },
@@ -3648,25 +2950,6 @@
       ]
     },
     {
-      "title": "Rocky",
-      "description": "Struggling Philadelphia boxer Rocky Balboa (Sylvester Stallone) has a chance to become a somebody when heavyweight champion Apollo Creed come up with the Bicentennial gimmick of fighting a sure-ringer and easily winning the bout himself. But someone forgot to tell Rocky, who trains earnestly. And in the climactic fight sequence, the &#8220;Italian Stallion&#8221; gets his ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/11/rocky_tmdb-1mcjmdbrlusxhosgjfi3pbeboxt_thumb.jpg",
-      "director": "John G. Avildsen",
-      "year": "1976",
-      "runtime": "120 min",
-      "rating": "PG",
-      "genres": [
-        "Drama"
-      ],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-12-15",
-          "url": "https://www.foxtheatre.ca/movies/rocky/"
-        }
-      ]
-    },
-    {
       "title": "Revue Event: THE TWILIGHT SAGA: NEW MOON (2009)",
       "description": "",
       "poster": "https://revuecinema.ca/wp-content/uploads/2024/10/the_twilight_saga_new_moon_tmdb-j5jm5pq78obaxx1whtsb115ekll.jpg",
@@ -3719,21 +3002,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "18:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "21:20"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-21",
@@ -3860,21 +3128,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "18:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-20",
-          "tm": "21:40"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-21",
@@ -4062,6 +3315,563 @@
           "c": "carlton",
           "dt": "2026-11-26",
           "tm": "21:40"
+        }
+      ]
+    },
+    {
+      "title": "Rocky: 50th Anniversary",
+      "description": "Struggling Philadelphia boxer Rocky Balboa (Sylvester Stallone) has a chance to become a somebody when heavyweight champion Apollo Creed come up with the Bicentennial gimmick of fighting a sure-ringer and easily winning the bout himself. But someone forgot to tell Rocky, who trains earnestly. And in the climactic fight sequence, the &#8220;Italian Stallion&#8221; gets his ...",
+      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/11/rockyposter_thumb.jpg",
+      "director": "John G. Avildsen",
+      "year": "1976",
+      "runtime": "120 min",
+      "rating": "PG",
+      "genres": [
+        "Drama",
+        "Sport"
+      ],
+      "showtimes": [
+        {
+          "c": "fox",
+          "dt": "2026-12-15",
+          "url": "https://www.foxtheatre.ca/movies/rocky-50th-anniversary/"
+        }
+      ]
+    },
+    {
+      "title": "It&#8217;s a Wonderful Life Anniversary Screening",
+      "description": "80th Anniversary Screening! “The most well-loved of all Christmas movies.” – Chicago Tribune Beset with personal and professional problems, George Bailey finds his previously happy life falling apart around him on Christmas Eve. Seeing no way out, George considers suicide from the edge of a bridge ­ but Clarence, his guardian angel, intervenes and shows ...",
+      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/11/screen_shot_2026-11-18_at_3.16.23_pm_thumb.png",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "fox",
+          "dt": "2026-12-12",
+          "url": "https://www.foxtheatre.ca/movies/its-a-wonderful-life-anniversary-screening/"
+        }
+      ]
+    },
+    {
+      "title": "Paid In Sweat: FIGHT CLUB (1999) – 4K Restoration!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/fight_club_tmdb-jsziioswpvroy9yow3xhwibdjq1-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-25",
+          "tm": "18:15",
+          "url": "https://revuecinema.ca/films/paid-in-sweat-fight-club-1999-4k-restoration/"
+        }
+      ]
+    },
+    {
+      "title": "Revue Event: BEGOTTEN (1991) – New 4K Restoration!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/begotten_tmdb-tddyshrlwbocg3m333jqxqju2vv-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-25",
+          "tm": "21:30",
+          "url": "https://revuecinema.ca/films/revue-event-begotten-1991-new-4k-restoration/"
+        }
+      ]
+    },
+    {
+      "title": "Designing The Movies: GILDA (1946) – New 4K Restoration!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/gilda_tmdb-46ekpjoweynbaqkdoxecdfbcauw-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-26",
+          "tm": "18:30",
+          "url": "https://revuecinema.ca/films/designing-the-movies-gilda-1946-new-4k-restoration/"
+        }
+      ]
+    },
+    {
+      "title": "Nightmare Alley: PULSE – 25th Anniversary Screening!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/mv5bmdzkodzjmdqtzdvlny00zgjiltk3ztytmzm5mtjkyzu0mmm4xkeyxkfqcgc@._v1_fmjpg_ux1000_-768x1138.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-26",
+          "tm": "21:30",
+          "url": "https://revuecinema.ca/films/nightmare-alley-pulse-25th-anniversary-screening/"
+        }
+      ]
+    },
+    {
+      "title": "Neon Dreams: CRASH (1996) – Presented on 35mm!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/crash_tmdb-gpai5oufyfglhocsytvvmqlby7a-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-27",
+          "tm": "18:30",
+          "url": "https://revuecinema.ca/films/neon-dreams-crash-1996-presented-on-35mm/"
+        },
+        {
+          "c": "revue",
+          "dt": "2026-11-27",
+          "tm": "21:30",
+          "url": "https://revuecinema.ca/films/neon-dreams-crash-1996-presented-on-35mm/"
+        }
+      ]
+    },
+    {
+      "title": "Throwback Cinema: THE NIGHTMARE BEFORE CHRISTMAS",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2024/07/the_nightmare_before_christmas_tmdb-oqffrnjk8e19rf7xvyen8ew0j7b-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-28",
+          "tm": "16:00",
+          "url": "https://revuecinema.ca/films/throwback-cinema-the-nightmare-before-christmas/"
+        }
+      ]
+    },
+    {
+      "title": "Anime At The Revue: COCOON: ONE SUMMER OF GIRLHOOD",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/mv5bndjjndi4nzetzjm3ny00m2exltljnwqtzdnknwm4zja2ztk3xkeyxkfqcgc@._v1_.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-28",
+          "tm": "13:30",
+          "url": "https://revuecinema.ca/films/anime-at-the-revue-cocoon-one-summer-of-childhood/"
+        }
+      ]
+    },
+    {
+      "title": "Dumpster Raccoon: BATMAN (1966) and MEXICAN BATWOMAN DOUBLE BILL!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/batman_tmdb-ibahizz1sfms4n03ahsge7i2g6s-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-28",
+          "tm": "19:00",
+          "url": "https://revuecinema.ca/films/dumpster-raccoon-batman-66-and-mexican-batwoman-double-bill/"
+        }
+      ]
+    },
+    {
+      "title": "The Big Boss",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/9VFYDWYnAhXAgyqgs94lwNmMBbk.jpg",
+      "year": "1971",
+      "genres": [
+        "Action"
+      ],
+      "showtimes": [
+        {
+          "c": "paradise",
+          "dt": "2026-11-22",
+          "tm": "14:00",
+          "id": "690543",
+          "url": "https://paradiseonbloor.com/purchase/690543/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-11-22",
+          "tm": "17:00",
+          "id": "698583",
+          "url": "https://paradiseonbloor.com/purchase/698583/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-11-22",
+          "tm": "21:00",
+          "id": "698585",
+          "url": "https://paradiseonbloor.com/purchase/698585/"
+        }
+      ]
+    },
+    {
+      "title": "M. Butterfly",
+      "description": "In 1960s China, French diplomat Rene Gallimard falls in love with an opera singer, Song Liling - but Song is not at all who Gallimard thinks.",
+      "poster": "https://image.tmdb.org/t/p/w500/vfutnJ9sgpAtNuPemksd26gd5dC.jpg",
+      "director": "David Cronenberg",
+      "year": "1993",
+      "runtime": "101 min",
+      "rating": "R",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "c": "paradise",
+          "dt": "2026-11-23",
+          "tm": "19:30",
+          "id": "635138",
+          "url": "https://paradiseonbloor.com/purchase/635138/"
+        }
+      ]
+    },
+    {
+      "title": "Don't Come Upstairs - with Mike Lobel",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "hotdocs",
+          "dt": "2026-12-16",
+          "tm": "12:00",
+          "id": "669082",
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=669082~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
+        }
+      ]
+    },
+    {
+      "title": "Waterwalker - 4K Restoration",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "hotdocs",
+          "dt": "2026-12-30",
+          "tm": "06:45",
+          "id": "644522",
+          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644522~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
+        }
+      ]
+    },
+    {
+      "title": "Twilight: Breaking Dawn - Part 2 (2012)",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/7IGdPaKujv0BjI0Zd0m0a4CzEjJ.jpg",
+      "year": "2012",
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-11-27",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-11-27",
+          "tm": "18:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-11-27",
+          "tm": "21:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-11-28",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-11-28",
+          "tm": "12:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-11-28",
+          "tm": "15:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-11-28",
+          "tm": "18:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-11-28",
+          "tm": "21:30"
+        }
+      ]
+    },
+    {
+      "title": "Drag on Film: The Room",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-11-27",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-11-27",
+          "tm": "20:00"
+        }
+      ]
+    },
+    {
+      "title": "Nights on the Farm NEar Dikanka",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-21",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-22",
+          "tm": "13:30"
+        }
+      ]
+    },
+    {
+      "title": "Flow",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+      "year": "2024",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-21",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-22",
+          "tm": "13:30"
+        }
+      ]
+    },
+    {
+      "title": "Watership Down",
+      "description": "Hoping to escape destruction by human developers and save their community, a colony of rabbits, led by Hazel and Fiver, seek out a safe place to set up a new warren.",
+      "poster": "https://image.tmdb.org/t/p/w500/q9ZcNxfquJbMTd6UfhAlJbmLBts.jpg",
+      "director": "Martin Rosen",
+      "year": "1978",
+      "runtime": "92 min",
+      "rating": "PG",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-21",
+          "tm": "17:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-22",
+          "tm": "17:00"
+        }
+      ]
+    },
+    {
+      "title": "All Dogs Go To Heaven",
+      "description": "A canine angel, Charlie, sneaks back to earth from heaven but ends up befriending an orphan girl who can speak to animals. In the process, Charlie learns that friendship is the most heavenly gift of all.",
+      "poster": "https://image.tmdb.org/t/p/w500/nmWh1NglDinfkHD9zCNqGWyhl7Q.jpg",
+      "director": "Don Bluth",
+      "year": "1989",
+      "runtime": "84 min",
+      "rating": "G",
+      "genres": [
+        "Drama",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-21",
+          "tm": "17:15"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-22",
+          "tm": "17:15"
+        }
+      ]
+    },
+    {
+      "title": "Breathless",
+      "description": "A small-time crook, hunted by the authorities for a car theft and the murder of a police officer, attempts to persuade a hip American journalism student to run away with him to Italy.",
+      "poster": "https://image.tmdb.org/t/p/w500/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg",
+      "director": "Jean-Luc Godard",
+      "year": "1960",
+      "runtime": "90 min",
+      "rating": "Not Rated",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-24",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-24",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-27",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-27",
+          "tm": "19:00"
+        }
+      ]
+    },
+    {
+      "title": "Blue Velvet",
+      "description": "A young man finds a severed human ear that is somehow connected to a mysterious lounge singer and a group of psychopathic criminals who have kidnapped her child.",
+      "poster": "https://image.tmdb.org/t/p/w500/6v1zYh2FKOYVddY5pCQhd4PO9uX.jpg",
+      "director": "David Lynch",
+      "year": "1986",
+      "runtime": "120 min",
+      "rating": "R",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-21",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-22",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Cinema Paradiso",
+      "description": "Salvatore, a famous film director, returns to his hometown for the funeral of the local theater's film projectionist, Alfredo. He reminisces about his life as a young boy falling in love with cinema.",
+      "poster": "https://image.tmdb.org/t/p/w500/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+      "director": "Giuseppe Tornatore",
+      "year": "1988",
+      "runtime": "174 min",
+      "rating": "PG",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-21",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-23",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-25",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Wake in",
+      "description": "After a bad gambling bet, a schoolteacher is marooned in a town full of crazy, drunk, violent men who threaten to make him just as crazy, drunk, and violent.",
+      "poster": "https://image.tmdb.org/t/p/w500/5XwMDn2acQZ3CHuJ3EDXLg348G3.jpg",
+      "director": "Ted Kotcheff",
+      "year": "1971",
+      "runtime": "109 min",
+      "rating": "R",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-27",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Planet of the Vampires",
+      "description": "After landing on a mysterious planet, a team of astronauts begin to turn on each other, swayed by the uncertain influence of the planet and its strange inhabitants.",
+      "poster": "https://image.tmdb.org/t/p/w500/bPpfT4r9HtHcri0eIknqpewoewM.jpg",
+      "director": "Mario Bava",
+      "year": "1965",
+      "runtime": "88 min",
+      "rating": "Not Rated",
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Adventure",
+        "Action"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-23",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "The Last Unicorn",
+      "description": "A beautiful unicorn sets out to learn if she truly is the last of her kind in this sparkling animated musical.",
+      "poster": "https://image.tmdb.org/t/p/w500/MRHFtXTjxC74MGCzHACcuqvHiw.jpg",
+      "director": "Jules Bass",
+      "year": "1982",
+      "runtime": "92 min",
+      "rating": "G",
+      "genres": [
+        "Fantasy",
+        "Animation",
+        "Family",
+        "Adventure"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-25",
+          "tm": "20:45"
         }
       ]
     }
