@@ -6928,5 +6928,112 @@
       "Drama",
       "Sport"
     ]
+  },
+  "closed for the holidays|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:34.377Z",
+    "_omdbTried": true
+  },
+  "private rental|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:35.444Z",
+    "_omdbTried": true
+  },
+  "silent revue: he who gets slapped (1924)|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:36.506Z",
+    "_omdbTried": true
+  },
+  "revue event: heated rivalry marathon!|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:37.570Z",
+    "_omdbTried": true
+  },
+  "35 on 35: the rapture (1991) – presented on 35mm!|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:38.637Z",
+    "_omdbTried": true
+  },
+  "revue event: the fin (2026) – toronto theatrical premiere with director  park sye-young in attendance!|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:39.705Z",
+    "_omdbTried": true
+  },
+  "x-mas horror classics: black christmas (1974) – presented on new 35mm print!|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:40.771Z",
+    "_omdbTried": true
+  },
+  "x-mas horror classics: gremlins (1984)|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:41.833Z",
+    "_omdbTried": true
+  },
+  "x-mas horror classics: night of the comet – presented on 35mm!|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:42.900Z",
+    "_omdbTried": true
+  },
+  "rental event: the great canadian comedy film festival|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:43.968Z",
+    "_omdbTried": true
+  },
+  "drunken cinema: die hard (1988)  – presented on 35mm!|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:45.030Z",
+    "_omdbTried": true
+  },
+  "godzilla minus zero|2026": {
+    "_tried": true,
+    "year": "2026",
+    "genres": [
+      "Sci-Fi",
+      "Horror",
+      "Action"
+    ],
+    "_cachedAt": "2026-11-24T20:28:46.094Z",
+    "_omdbTried": true,
+    "omdbDirector": "Takashi Yamazaki",
+    "omdbRuntime": "119 min",
+    "omdbDescription": "Direct continuation of Takashi Yamazaki's Godzilla Minus One."
+  },
+  "zi: toronto premiere!|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:47.158Z",
+    "_omdbTried": true
+  },
+  "bleeding edge fest: castration movie chapter iii.ii junior ghosts—premorphic drift; a fragmentary passage + ee|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-24T20:28:48.219Z",
+    "_omdbTried": true
+  },
+  "ken russell's the devils (1971)|1971": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
+    "year": "1971",
+    "genres": [
+      "Drama",
+      "History",
+      "Horror"
+    ],
+    "_cachedAt": "2026-11-24T20:28:49.346Z",
+    "_omdbTried": true
+  },
+  "nightcrawler (2014)|2014": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg",
+    "year": "2014",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "_cachedAt": "2026-11-24T20:28:50.406Z",
+    "_omdbTried": true,
+    "omdbDirector": "Dan Gilroy",
+    "omdbRuntime": "117 min",
+    "omdbRating": "R",
+    "omdbDescription": "A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant."
   }
 }
