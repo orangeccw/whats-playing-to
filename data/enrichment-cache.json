@@ -7035,5 +7035,70 @@
     "omdbRuntime": "117 min",
     "omdbRating": "R",
     "omdbDescription": "A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant."
+  },
+  "wild horse nine|2026": {
+    "_tried": true,
+    "year": "2026",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "_cachedAt": "2026-11-26T19:23:45.920Z",
+    "_omdbTried": true,
+    "omdbDirector": "Martin McDonagh"
+  },
+  "northern frights: black christmas w/ art hindle &#038; lynne griffin|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-26T19:23:46.973Z",
+    "_omdbTried": true
+  },
+  "minotaur|2026": {
+    "_tried": true,
+    "year": "2026",
+    "genres": [
+      "Drama",
+      "Crime",
+      "Thriller"
+    ],
+    "_cachedAt": "2026-11-26T19:23:48.025Z",
+    "_omdbTried": true,
+    "omdbDirector": "Andrey Zvyagintsev",
+    "omdbRuntime": "135 min"
+  },
+  "it&#8217;s a wonderful life fundraiser screening|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-26T19:23:49.082Z",
+    "_omdbTried": true
+  },
+  "christmas classics: home alone (1990)|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-26T19:23:50.139Z",
+    "_omdbTried": true
+  },
+  "anime at the revue: tokyo godfathers (2003)|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-26T19:23:51.193Z",
+    "_omdbTried": true
+  },
+  "in waves|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/ry9Kj3maM9WllIe9T6C7EnS5kxI.jpg",
+    "year": "2026",
+    "genres": [
+      "Animation",
+      "Romance",
+      "Drama"
+    ],
+    "_cachedAt": "2026-11-26T19:23:52.245Z",
+    "_omdbTried": true,
+    "omdbDirector": "Phuong Mai Nguyen",
+    "omdbRuntime": "90 min",
+    "omdbDescription": "AJ meets Kristen in high school. Kristen loves surfing. When illness upends Kristen's life, they face adversity with dignity while sharing their passion for surfing and the ocean."
+  },
+  "double feature: fugs film + nova '78|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-26T19:23:53.297Z",
+    "_omdbTried": true
   }
 }
