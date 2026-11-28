@@ -4214,7 +4214,7 @@
       "Family",
       "Fantasy"
     ],
-    "_cachedAt": "2026-11-21T17:04:10.270Z",
+    "_cachedAt": "2026-11-28T17:55:07.212Z",
     "_omdbTried": true
   },
   "clearcut (restoration)|1991": {
@@ -6860,7 +6860,7 @@
       "Thriller",
       "Crime"
     ],
-    "_cachedAt": "2026-11-21T17:04:14.574Z",
+    "_cachedAt": "2026-11-28T17:55:14.721Z",
     "_omdbTried": true,
     "omdbDirector": "David Lynch",
     "omdbRuntime": "120 min",
@@ -6875,7 +6875,7 @@
       "Drama",
       "Romance"
     ],
-    "_cachedAt": "2026-11-21T17:04:15.687Z",
+    "_cachedAt": "2026-11-28T17:55:11.519Z",
     "_omdbTried": true,
     "omdbDirector": "Giuseppe Tornatore",
     "omdbRuntime": "174 min",
@@ -7100,5 +7100,106 @@
     "_tried": true,
     "_cachedAt": "2026-11-26T19:23:53.297Z",
     "_omdbTried": true
+  },
+  "stompbox: welcome space brothers – toronto theatrical premiere!|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-28T17:55:03.010Z",
+    "_omdbTried": true
+  },
+  "double feature: notorious + to catch a thief|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-28T17:55:04.059Z",
+    "_omdbTried": true
+  },
+  "borderline funny|": {
+    "_tried": true,
+    "_cachedAt": "2026-11-28T17:55:05.111Z",
+    "_omdbTried": true
+  },
+  "violent night 2|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+    "year": "2026",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "_cachedAt": "2026-11-28T17:55:06.161Z",
+    "_omdbTried": true,
+    "omdbDirector": "Tommy Wirkola",
+    "omdbDescription": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall."
+  },
+  "the outlaw|1976": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/92BZIFPbyCPNhExyFScxA3xF1dy.jpg",
+    "year": "1976",
+    "genres": [
+      "Western"
+    ],
+    "_cachedAt": "2026-11-28T17:55:08.266Z",
+    "_omdbTried": true,
+    "omdbDirector": "Clint Eastwood",
+    "omdbRuntime": "135 min",
+    "omdbRating": "PG",
+    "omdbDescription": "Avenging his murdered family, a Missouri farmer hunts down brutal Union soldiers."
+  },
+  "he walked by night|1949": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/wAhLdEjC9iIvF6Oly42Qs3LXKuL.jpg",
+    "year": "1949",
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "_cachedAt": "2026-11-28T17:55:09.367Z",
+    "_omdbTried": true,
+    "omdbDirector": "Alfred L. Werker",
+    "omdbRuntime": "79 min",
+    "omdbRating": "Approved",
+    "omdbDescription": "This film-noir piece, told in semi-documentary style, follows police on the hunt for a resourceful criminal who shoots and kills a cop."
+  },
+  "beat the devil|1953": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/jztp9bhYDGAMK7WgvLA3mmzLseN.jpg",
+    "year": "1953",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Crime"
+    ],
+    "_cachedAt": "2026-11-28T17:55:10.416Z",
+    "_omdbTried": true,
+    "omdbDirector": "John Huston",
+    "omdbRuntime": "89 min",
+    "omdbRating": "Approved",
+    "omdbDescription": "On their way to Africa are a group of rogues who hope to get rich there, and a seemingly innocent British couple. They meet and things happen..."
+  },
+  "le cercle rouge the red circle|1970": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/w56La43IJnGpLepgqfGCAZsbQPp.jpg",
+    "year": "1970",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "_cachedAt": "2026-11-28T17:55:12.615Z",
+    "_omdbTried": true
+  },
+  "mulholland drive|2001": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/x7A59t6ySylr1L7aubOQEA480vM.jpg",
+    "year": "2001",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Mystery"
+    ],
+    "_cachedAt": "2026-11-28T17:55:13.668Z",
+    "_omdbTried": true,
+    "omdbDirector": "David Lynch",
+    "omdbRuntime": "147 min",
+    "omdbRating": "R",
+    "omdbDescription": "After a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality."
   }
 }

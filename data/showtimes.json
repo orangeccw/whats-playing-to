@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-11-28",
   "cinemas": {
     "fox": {
       "name": "Fox Theatre",
@@ -154,25 +154,6 @@
       ]
     },
     {
-      "title": "NAZA",
-      "description": "&#8220;Naza,&#8221; the latest film from the documentary filmmakers behind the Oscar-winning &#8220;No Other Land,&#8221; has won the Special Jury Prize and is notable for being the only documentary selected for the main competition at the Venice International Film Festival, added just a few days before the screening due to safety concerns. This powerful and important ...",
-      "poster": "https://image.tmdb.org/t/p/w500/b4Gyj8VRoJAeU13jfKPuOTMr5GL.jpg",
-      "director": "Iyabo Kwayana",
-      "year": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-11-27",
-          "tm": "09:30",
-          "id": "658890",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=658890~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
       "title": "You Can See Everything",
       "description": "From boundary-pushing directors Nathan Fielder (THE REHERSAL) and Lance Oppenheim (PRIMETIME, SPERM WORLD) comes YOU CAN SEE EVERYTHING. Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year ...",
       "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/10/you_can_see_everything_tmdb-qhfwz1bsemg5rcs6tastmgqggmt_thumb.jpg",
@@ -271,18 +252,18 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-11-27",
-          "tm": "21:00"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-11-29",
-          "tm": "21:00"
+          "tm": "15:00"
         },
         {
           "c": "kingsway",
           "dt": "2026-12-01",
-          "tm": "21:00"
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-04",
+          "tm": "15:00"
         }
       ]
     },
@@ -301,27 +282,6 @@
           "tm": "06:00",
           "id": "661665",
           "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
-      "title": "Enter the Dragon",
-      "description": "A Shaolin monk travels to an island fortress to spy on an opium lord - who is also a former monk from his temple - under the guise of attending a martial arts tournament.",
-      "poster": "https://image.tmdb.org/t/p/w500/fyrh2ULEcmLpGTVLPQqFW45hqr5.jpg",
-      "director": "Robert Clouse",
-      "year": "1973",
-      "runtime": "99 min",
-      "rating": "R",
-      "genres": [
-        "Action"
-      ],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-11-27",
-          "tm": "14:30",
-          "id": "661657",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=661657~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
         }
       ]
     },
@@ -454,26 +414,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-28",
           "tm": "02:00"
         },
@@ -598,26 +538,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-28",
           "tm": "01:00"
         },
@@ -725,19 +645,6 @@
           "c": "carlton",
           "dt": "2026-12-03",
           "tm": "21:40"
-        }
-      ]
-    },
-    {
-      "title": "Drawn In: The Girl Who Leapt Through Time",
-      "description": "Part of our ongoing series &#8220;Drawn In.&#8221; Wildly creative, romantic, hilarious, and refreshingly original, The Girl Who Leapt Through Time is irresistibly charming. &#8220;The Girl Who Leapt Through Time&#8221; is an early gem by Mamoru Hosoda, known for his stunning visuals and heartfelt storytelling. The film follows Makoto, a typical teenage girl who discovers she can ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/10/gwltt_keyart_print_comingsoon.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-11-26",
-          "url": "https://www.foxtheatre.ca/movies/drawn-in-the-girl-who-leapt-through-time/"
         }
       ]
     },
@@ -786,11 +693,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-11-27",
-          "url": "https://www.foxtheatre.ca/movies/club-kid/"
-        },
         {
           "c": "fox",
           "dt": "2026-11-28",
@@ -904,16 +806,6 @@
       "showtimes": [
         {
           "c": "fox",
-          "dt": "2026-11-26",
-          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
-        },
-        {
-          "c": "fox",
-          "dt": "2026-11-27",
-          "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
-        },
-        {
-          "c": "fox",
           "dt": "2026-11-29",
           "url": "https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/"
         },
@@ -955,26 +847,6 @@
         "War"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "18:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "18:35"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-28",
@@ -1163,11 +1035,6 @@
       "showtimes": [
         {
           "c": "fox",
-          "dt": "2026-11-27",
-          "url": "https://www.foxtheatre.ca/movies/the-devils/"
-        },
-        {
-          "c": "fox",
           "dt": "2026-12-09",
           "url": "https://www.foxtheatre.ca/movies/the-devils/"
         }
@@ -1267,13 +1134,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-11-27",
-          "tm": "11:45",
-          "id": "650659",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650659~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        },
         {
           "c": "hotdocs",
           "dt": "2026-12-05",
@@ -1930,93 +1790,6 @@
       ]
     },
     {
-      "title": "Victorian Psycho",
-      "description": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
-      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "director": "Zachary Wigon",
-      "year": "2026",
-      "runtime": "102 min",
-      "rating": "R",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "19:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "21:50"
-        }
-      ]
-    },
-    {
-      "title": "How to Rob a Bank",
-      "description": "Bank robbers are posting their heists on social media, causing police to chase them.",
-      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "director": "David Leitch",
-      "year": "2026",
-      "rating": "R",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "21:45"
-        }
-      ]
-    },
-    {
-      "title": "Ebenezer: A Christmas Carol",
-      "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-      "poster": "https://image.tmdb.org/t/p/w500/AgmA793SvgZidRwYJvba5MjK3m1.jpg",
-      "director": "Ti West",
-      "year": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "21:55"
-        }
-      ]
-    },
-    {
       "title": "News From Home - 50th Anniversary",
       "description": "",
       "poster": null,
@@ -2028,35 +1801,6 @@
           "tm": "12:15",
           "id": "665982",
           "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=665982~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
-      "title": "Twilight: Breaking Dawn - Part 1 (2011)",
-      "description": "",
-      "poster": "https://image.tmdb.org/t/p/w500/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
-      "director": "Ricky Sans",
-      "year": "2011",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Romance"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "18:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "21:30"
         }
       ]
     },
@@ -2074,26 +1818,6 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-11-26",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-26",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-27",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-27",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-11-28",
           "tm": "15:00"
         },
@@ -2141,74 +1865,26 @@
           "c": "kingsway",
           "dt": "2026-12-02",
           "tm": "19:00"
-        }
-      ]
-    },
-    {
-      "title": "Nights of Cabiria",
-      "description": "A waifish prostitute wanders the streets of Rome looking for true love but finds only heartbreak.",
-      "poster": "https://image.tmdb.org/t/p/w500/xF4oCG3PLNbcrtPZbqB3BtkIbKg.jpg",
-      "director": "Federico Fellini",
-      "year": "1957",
-      "runtime": "110 min",
-      "rating": "Not Rated",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "showtimes": [
+        },
         {
           "c": "kingsway",
-          "dt": "2026-11-28",
+          "dt": "2026-12-03",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-28",
+          "dt": "2026-12-03",
           "tm": "19:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-30",
+          "dt": "2026-12-04",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-30",
+          "dt": "2026-12-04",
           "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-02",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-02",
-          "tm": "19:00"
-        }
-      ]
-    },
-    {
-      "title": "Playtime",
-      "description": "",
-      "poster": "https://image.tmdb.org/t/p/w500/kQOrS0DLUXYsqPMedM2G6NJcJBq.jpg",
-      "director": "Heinz Liesendahl",
-      "year": "1967",
-      "runtime": "45 min",
-      "genres": [
-        "Comedy"
-      ],
-      "showtimes": [
-        {
-          "c": "kingsway",
-          "dt": "2026-11-26",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-11-30",
-          "tm": "20:45"
         }
       ]
     },
@@ -2369,31 +2045,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "18:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "21:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-28",
           "tm": "02:00"
         },
@@ -2471,37 +2122,6 @@
           "c": "carlton",
           "dt": "2026-12-03",
           "tm": "18:30"
-        }
-      ]
-    },
-    {
-      "title": "Chinatown (1974)",
-      "description": "A private detective hired to expose an adulterer in 1930s Los Angeles finds himself caught up in a web of deceit, corruption, and murder.",
-      "poster": "https://image.tmdb.org/t/p/w500/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
-      "director": "Roman Polanski",
-      "year": "1974",
-      "runtime": "130 min",
-      "rating": "R",
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Thriller"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "18:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "21:40"
         }
       ]
     },
@@ -2518,36 +2138,6 @@
         "Fantasy"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "19:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-26",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "21:40"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-28",
@@ -2681,54 +2271,6 @@
       ]
     },
     {
-      "title": "Designing The Movies: GILDA (1946) – New 4K Restoration!",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/gilda_tmdb-46ekpjoweynbaqkdoxecdfbcauw-768x1152.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-26",
-          "tm": "18:30",
-          "url": "https://revuecinema.ca/films/designing-the-movies-gilda-1946-new-4k-restoration/"
-        }
-      ]
-    },
-    {
-      "title": "Nightmare Alley: PULSE – 25th Anniversary Screening!",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/mv5bmdzkodzjmdqtzdvlny00zgjiltk3ztytmzm5mtjkyzu0mmm4xkeyxkfqcgc@._v1_fmjpg_ux1000_-768x1138.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-26",
-          "tm": "21:30",
-          "url": "https://revuecinema.ca/films/nightmare-alley-pulse-25th-anniversary-screening/"
-        }
-      ]
-    },
-    {
-      "title": "Neon Dreams: CRASH (1996) – Presented on 35mm!",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/crash_tmdb-gpai5oufyfglhocsytvvmqlby7a-768x1152.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-11-27",
-          "tm": "18:30",
-          "url": "https://revuecinema.ca/films/neon-dreams-crash-1996-presented-on-35mm/"
-        },
-        {
-          "c": "revue",
-          "dt": "2026-11-27",
-          "tm": "21:30",
-          "url": "https://revuecinema.ca/films/neon-dreams-crash-1996-presented-on-35mm/"
-        }
-      ]
-    },
-    {
       "title": "Throwback Cinema: THE NIGHTMARE BEFORE CHRISTMAS",
       "description": "",
       "poster": "https://revuecinema.ca/wp-content/uploads/2024/07/the_nightmare_before_christmas_tmdb-oqffrnjk8e19rf7xvyen8ew0j7b-768x1152.jpg",
@@ -2819,21 +2361,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "18:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "21:30"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-28",
           "tm": "01:00"
         },
@@ -2941,24 +2468,6 @@
           "c": "carlton",
           "dt": "2026-12-03",
           "tm": "21:30"
-        }
-      ]
-    },
-    {
-      "title": "Drag on Film: The Room",
-      "description": "",
-      "poster": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "20:00"
         }
       ]
     },
@@ -2978,22 +2487,32 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-11-27",
+          "dt": "2026-11-28",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-11-27",
+          "dt": "2026-11-28",
           "tm": "19:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-12-01",
+          "dt": "2026-11-30",
           "tm": "15:00"
         },
         {
           "c": "kingsway",
-          "dt": "2026-12-01",
+          "dt": "2026-11-30",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-02",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-02",
           "tm": "19:00"
         }
       ]
@@ -3200,21 +2719,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "18:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "21:30"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-11-28",
           "tm": "02:00"
         },
@@ -3350,28 +2854,6 @@
       ]
     },
     {
-      "title": "Bleeding Edge Fest: Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage + ee",
-      "description": "",
-      "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/350/2026/09/25172002/3n1YILG3Dlz8RkwrpntCfHDvHwM.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "paradise",
-          "dt": "2026-11-26",
-          "tm": "18:00",
-          "id": "670075",
-          "url": "https://paradiseonbloor.com/purchase/670075/"
-        },
-        {
-          "c": "paradise",
-          "dt": "2026-11-26",
-          "tm": "21:30",
-          "id": "670080",
-          "url": "https://paradiseonbloor.com/purchase/670080/"
-        }
-      ]
-    },
-    {
       "title": "Ken Russell's The Devils (1971)",
       "description": "",
       "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
@@ -3382,21 +2864,6 @@
         "Horror"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "19:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "21:45"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-28",
@@ -3523,21 +2990,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "19:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-11-27",
-          "tm": "21:50"
-        },
         {
           "c": "carlton",
           "dt": "2026-11-28",
@@ -3808,31 +3260,31 @@
       "showtimes": [
         {
           "c": "paradise",
-          "dt": "2026-11-27",
+          "dt": "2026-11-30",
           "tm": "15:00",
-          "id": "732920",
-          "url": "https://paradiseonbloor.com/purchase/732920/"
+          "id": "732922",
+          "url": "https://paradiseonbloor.com/purchase/732922/"
         },
         {
           "c": "paradise",
-          "dt": "2026-11-27",
+          "dt": "2026-11-30",
           "tm": "18:00",
-          "id": "670084",
-          "url": "https://paradiseonbloor.com/purchase/670084/"
+          "id": "713777",
+          "url": "https://paradiseonbloor.com/purchase/713777/"
         },
         {
           "c": "paradise",
-          "dt": "2026-11-27",
-          "tm": "21:00",
-          "id": "670086",
-          "url": "https://paradiseonbloor.com/purchase/670086/"
+          "dt": "2026-11-30",
+          "tm": "20:30",
+          "id": "698598",
+          "url": "https://paradiseonbloor.com/purchase/698598/"
         }
       ]
     },
     {
       "title": "Double Feature: Fugs Film + Nova '78",
       "description": "",
-      "poster": null,
+      "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/350/2026/11/02155449/gmMLvZcFFN3NuHKlFuUZkM6LItV.jpg",
       "genres": [],
       "showtimes": [
         {
@@ -3854,7 +3306,364 @@
           "dt": "2026-11-28",
           "tm": "21:00",
           "id": "670091",
-          "url": "https://paradiseonbloor.com/purchase/670091/"
+          "url": "https://paradiseonbloor.com/purchase/670091/",
+          "soldOut": true
+        }
+      ]
+    },
+    {
+      "title": "CLOSED FOR PRIVATE RENTAL",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2024/07/close-sign-picture.png",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-11-29",
+          "tm": "13:00",
+          "url": "https://revuecinema.ca/films/closed-for-private-rental/"
+        },
+        {
+          "c": "revue",
+          "dt": "2026-12-20",
+          "tm": "18:00",
+          "url": "https://revuecinema.ca/films/closed-for-private-rental/"
+        }
+      ]
+    },
+    {
+      "title": "Stompbox: WELCOME SPACE BROTHERS – Toronto Theatrical Premiere!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/welcome_space_brothers_tmdb-26duvv7ej22cywll2dxvynumj2z-768x1129.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-07",
+          "tm": "21:30",
+          "url": "https://revuecinema.ca/films/stompbox-welcome-space-brothers-toronto-theatrical-premiere/"
+        }
+      ]
+    },
+    {
+      "title": "Double Feature: Notorious + To Catch a Thief",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "paradise",
+          "dt": "2026-11-29",
+          "tm": "13:00",
+          "id": "703747",
+          "url": "https://paradiseonbloor.com/purchase/703747/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-11-29",
+          "tm": "17:15",
+          "id": "698596",
+          "url": "https://paradiseonbloor.com/purchase/698596/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-11-29",
+          "tm": "21:15",
+          "id": "707070",
+          "url": "https://paradiseonbloor.com/purchase/707070/"
+        }
+      ]
+    },
+    {
+      "title": "Borderline Funny",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-12-03",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-03",
+          "tm": "18:30"
+        }
+      ]
+    },
+    {
+      "title": "Violent Night 2",
+      "description": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
+      "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+      "director": "Tommy Wirkola",
+      "year": "2026",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-12-04",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-04",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-04",
+          "tm": "21:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-05",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-05",
+          "tm": "13:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-05",
+          "tm": "16:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-05",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-05",
+          "tm": "21:30"
+        }
+      ]
+    },
+    {
+      "title": "Nights on the Farm Near Dikanka",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-29",
+          "tm": "13:30"
+        }
+      ]
+    },
+    {
+      "title": "Flow",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+      "year": "2024",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-29",
+          "tm": "13:30"
+        }
+      ]
+    },
+    {
+      "title": "The Outlaw",
+      "description": "Avenging his murdered family, a Missouri farmer hunts down brutal Union soldiers.",
+      "poster": "https://image.tmdb.org/t/p/w500/92BZIFPbyCPNhExyFScxA3xF1dy.jpg",
+      "director": "Clint Eastwood",
+      "year": "1976",
+      "runtime": "135 min",
+      "rating": "PG",
+      "genres": [
+        "Western"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-28",
+          "tm": "17:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-29",
+          "tm": "17:00"
+        }
+      ]
+    },
+    {
+      "title": "He Walked by Night",
+      "description": "This film-noir piece, told in semi-documentary style, follows police on the hunt for a resourceful criminal who shoots and kills a cop.",
+      "poster": "https://image.tmdb.org/t/p/w500/wAhLdEjC9iIvF6Oly42Qs3LXKuL.jpg",
+      "director": "Alfred L. Werker",
+      "year": "1949",
+      "runtime": "79 min",
+      "rating": "Approved",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-28",
+          "tm": "17:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-29",
+          "tm": "17:00"
+        }
+      ]
+    },
+    {
+      "title": "Beat the Devil",
+      "description": "On their way to Africa are a group of rogues who hope to get rich there, and a seemingly innocent British couple. They meet and things happen...",
+      "poster": "https://image.tmdb.org/t/p/w500/jztp9bhYDGAMK7WgvLA3mmzLseN.jpg",
+      "director": "John Huston",
+      "year": "1953",
+      "runtime": "89 min",
+      "rating": "Approved",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-29",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-01",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-04",
+          "tm": "19:00"
+        }
+      ]
+    },
+    {
+      "title": "Cinema Paradiso",
+      "description": "Salvatore, a famous film director, returns to his hometown for the funeral of the local theater's film projectionist, Alfredo. He reminisces about his life as a young boy falling in love with cinema.",
+      "poster": "https://image.tmdb.org/t/p/w500/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+      "director": "Giuseppe Tornatore",
+      "year": "1988",
+      "runtime": "174 min",
+      "rating": "PG",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-28",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-30",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-02",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Le Cercle Rouge The Red Circle",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/w56La43IJnGpLepgqfGCAZsbQPp.jpg",
+      "year": "1970",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-28",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-11-30",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-02",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Mulholland Drive",
+      "description": "After a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality.",
+      "poster": "https://image.tmdb.org/t/p/w500/x7A59t6ySylr1L7aubOQEA480vM.jpg",
+      "director": "David Lynch",
+      "year": "2001",
+      "runtime": "147 min",
+      "rating": "R",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Mystery"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-11-29",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-03",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Blue Velvet",
+      "description": "A young man finds a severed human ear that is somehow connected to a mysterious lounge singer and a group of psychopathic criminals who have kidnapped her child.",
+      "poster": "https://image.tmdb.org/t/p/w500/6v1zYh2FKOYVddY5pCQhd4PO9uX.jpg",
+      "director": "David Lynch",
+      "year": "1986",
+      "runtime": "120 min",
+      "rating": "R",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-01",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-04",
+          "tm": "20:45"
         }
       ]
     }
