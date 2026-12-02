@@ -3187,17 +3187,19 @@
   },
   "wicker|2026": {
     "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
     "year": "2026",
     "genres": [
       "Romance",
       "Fantasy",
       "Comedy"
     ],
-    "_cachedAt": "2026-09-17T14:36:25.283Z",
+    "_cachedAt": "2026-12-02T07:30:05.855Z",
     "_omdbTried": true,
     "omdbDirector": "Alex Huston Fischer",
     "omdbRuntime": "105 min",
-    "omdbRating": "R"
+    "omdbRating": "R",
+    "omdbDescription": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village."
   },
   "unsubculture presents: samsara|": {
     "_tried": true,
@@ -7201,5 +7203,127 @@
     "omdbRuntime": "147 min",
     "omdbRating": "R",
     "omdbDescription": "After a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality."
+  },
+  "panic room|2002": {
+    "_tried": true,
+    "year": "2002",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "_cachedAt": "2026-12-02T07:29:53.964Z",
+    "_omdbTried": true,
+    "omdbDirector": "David Fincher",
+    "omdbRuntime": "112 min",
+    "omdbRating": "R"
+  },
+  "when animals attacks: the revenant (2015)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:29:55.035Z",
+    "_omdbTried": true
+  },
+  "st. joseph’s health centre holiday fundraiser screening: elf (2003)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:29:56.108Z",
+    "_omdbTried": true
+  },
+  "x-mas horror classics: to all a goodnight (1980)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:29:57.192Z",
+    "_omdbTried": true
+  },
+  "designing the movies: in bruges (2008)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:29:58.265Z",
+    "_omdbTried": true
+  },
+  "christmas classics: ernest saves christmas (1988) – presented on 35mm!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:29:59.345Z",
+    "_omdbTried": true
+  },
+  "neon dreams: michael clayton (2007)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:30:00.424Z",
+    "_omdbTried": true
+  },
+  "throwback cinema: hook (1991) – 4k restoration!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:30:01.506Z",
+    "_omdbTried": true
+  },
+  "inside out run it back: carol|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:30:02.589Z",
+    "_omdbTried": true
+  },
+  "the basement revue|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:30:03.682Z",
+    "_omdbTried": true
+  },
+  "the departed: 20th anniversary (2006)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:29:52.256Z"
+  },
+  "batman returns (1992)|1992": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
+    "year": "1992",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "_cachedAt": "2026-12-02T07:30:06.932Z",
+    "_omdbTried": true,
+    "omdbDirector": "Tim Burton",
+    "omdbRuntime": "126 min",
+    "omdbRating": "PG-13",
+    "omdbDescription": "While Batman deals with a deformed man calling himself the Penguin wreaking havoc across Gotham with the help of a cruel businessman, a female employee of the latter becomes the Catwoman with her own vendetta."
+  },
+  "love actually (2003)|2003": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
+    "year": "2003",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Drama"
+    ],
+    "_cachedAt": "2026-12-02T07:30:08.012Z",
+    "_omdbTried": true,
+    "omdbDirector": "Richard Curtis",
+    "omdbRuntime": "135 min",
+    "omdbRating": "R",
+    "omdbDescription": "Follows the lives of eight very different couples in dealing with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London, England."
+  },
+  "spider-man: \"brand new\" brand new day|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "year": "2026",
+    "genres": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "_cachedAt": "2026-12-02T07:30:09.174Z",
+    "_omdbTried": true
+  },
+  "the departed: 20th anniversary (2006)|2006": {
+    "_tried": true,
+    "_cachedAt": "2026-12-02T07:30:04.768Z",
+    "_omdbTried": true,
+    "omdbPoster": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "omdbDirector": "Martin Scorsese",
+    "omdbYear": "2006",
+    "omdbRuntime": "151 min",
+    "omdbRating": "R",
+    "omdbGenres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "omdbDescription": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston."
   }
 }
