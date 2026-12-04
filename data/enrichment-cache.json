@@ -7325,5 +7325,78 @@
       "Thriller"
     ],
     "omdbDescription": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston."
+  },
+  "sold out &#8211; sing-along! white christmas|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-04T07:03:49.005Z",
+    "_omdbTried": true
+  },
+  "stompbox: the saturday morning all-you-can-eat cereal cartoon party (christmas edition)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-04T07:03:50.063Z",
+    "_omdbTried": true
+  },
+  "dumpster raccoon: les miserables singalong and open stage holiday spectacular|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-04T07:03:51.119Z",
+    "_omdbTried": true
+  },
+  "the fox (2026)|1981": {
+    "_tried": true,
+    "year": "1981",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Drama",
+      "Family"
+    ],
+    "_cachedAt": "2026-12-04T07:03:52.183Z",
+    "_omdbTried": true,
+    "omdbDirector": "Ted Berman",
+    "omdbRuntime": "83 min",
+    "omdbRating": "G",
+    "omdbDescription": "A fox named Tod and a hound named Copper vow to be best friends forever. But as Copper grows into a hunting dog, their unlikely friendship faces the ultimate test."
+  },
+  "(not-so) terrible twos: home alone 2: lost in new york (1992)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-04T07:03:53.244Z",
+    "_omdbTried": true
+  },
+  "ray gunn|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "year": "2026",
+    "genres": [
+      "Animation",
+      "Sci-Fi",
+      "Crime",
+      "Mystery"
+    ],
+    "_cachedAt": "2026-12-04T07:03:54.302Z",
+    "_omdbTried": true,
+    "omdbDirector": "Brad Bird",
+    "omdbDescription": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor..."
+  },
+  "doc soup: tomson highway: permanent astonishment|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-04T07:03:55.359Z",
+    "_omdbTried": true
+  },
+  "doc soup: soul patrol|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-04T07:03:56.566Z",
+    "_omdbTried": true
+  },
+  "parkway drive home|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/8cABaM3PTv3bHkUDashfHvEdelc.jpg",
+    "year": "2026",
+    "_cachedAt": "2026-12-04T07:03:57.627Z",
+    "_omdbTried": true,
+    "omdbDirector": "Macario De Souza",
+    "omdbRuntime": "88 min",
+    "omdbGenres": [
+      "Documentary"
+    ]
   }
 }
