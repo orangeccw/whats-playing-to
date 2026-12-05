@@ -4216,7 +4216,7 @@
       "Family",
       "Fantasy"
     ],
-    "_cachedAt": "2026-11-28T17:55:07.212Z",
+    "_cachedAt": "2026-12-05T18:35:40.746Z",
     "_omdbTried": true
   },
   "clearcut (restoration)|1991": {
@@ -6433,12 +6433,12 @@
   },
   "the bicycle thieves|1948": {
     "_tried": true,
-    "poster": "https://image.tmdb.org/t/p/w500/iPdVqIpmR3bRvOQJPrn4pr2KR3q.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/fGvWNHxCaYX4UgnByZXytPjZRzP.jpg",
     "year": "1948",
     "genres": [
       "Drama"
     ],
-    "_cachedAt": "2026-11-14T16:20:00.462Z",
+    "_cachedAt": "2026-12-05T18:35:46.994Z",
     "_omdbTried": true
   },
   "watership down|1978": {
@@ -6482,7 +6482,7 @@
       "Drama",
       "Comedy"
     ],
-    "_cachedAt": "2026-11-14T16:20:03.645Z",
+    "_cachedAt": "2026-12-05T18:35:45.940Z",
     "_omdbTried": true,
     "omdbDirector": "Federico Fellini",
     "omdbRuntime": "110 min",
@@ -7138,7 +7138,7 @@
     "genres": [
       "Western"
     ],
-    "_cachedAt": "2026-11-28T17:55:08.266Z",
+    "_cachedAt": "2026-12-05T18:35:50.106Z",
     "_omdbTried": true,
     "omdbDirector": "Clint Eastwood",
     "omdbRuntime": "135 min",
@@ -7398,5 +7398,176 @@
     "omdbGenres": [
       "Documentary"
     ]
+  },
+  "don’t be so political: dirty pretty things (2002)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-05T18:35:34.543Z",
+    "_omdbTried": true
+  },
+  "pandora's box: 4k restoration!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-05T18:35:35.569Z",
+    "_omdbTried": true
+  },
+  "the holiday: 20th anniversary (2006)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-05T18:35:29.873Z"
+  },
+  "elf (2003)|2003": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+    "year": "2003",
+    "genres": [
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "_cachedAt": "2026-12-05T18:35:37.631Z",
+    "_omdbTried": true,
+    "omdbDirector": "Jon Favreau",
+    "omdbRuntime": "97 min",
+    "omdbRating": "PG",
+    "omdbDescription": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit."
+  },
+  "the thing (1982)|1982": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+    "year": "1982",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "_cachedAt": "2026-12-05T18:35:38.665Z",
+    "_omdbTried": true,
+    "omdbDirector": "John Carpenter",
+    "omdbRuntime": "109 min",
+    "omdbRating": "R",
+    "omdbDescription": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
+  },
+  "evenings on the farm near dikanka|1961": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/yBzyHEDJyA0BwTUd2kSo8TnNLIt.jpg",
+    "year": "1961",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "_cachedAt": "2026-12-05T18:35:39.717Z",
+    "_omdbTried": true
+  },
+  "the man who would be kings|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-05T18:35:41.775Z",
+    "_omdbTried": true
+  },
+  "kiss me deadly|1955": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/z7me91nrpWLHY1mZOB2v20cK0zY.jpg",
+    "year": "1955",
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Crime"
+    ],
+    "_cachedAt": "2026-12-05T18:35:42.804Z",
+    "_omdbTried": true,
+    "omdbDirector": "Robert Aldrich",
+    "omdbRuntime": "106 min",
+    "omdbRating": "Approved",
+    "omdbDescription": "A doomed hitchhiker pulls a tough private investigator into a deadly whirlpool of intrigue."
+  },
+  "the hitch hiker|1953": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/9ORvQWC2o0FwIEl6zYU1jw9qH0X.jpg",
+    "year": "1953",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Drama"
+    ],
+    "_cachedAt": "2026-12-05T18:35:43.833Z",
+    "_omdbTried": true,
+    "omdbDirector": "Ida Lupino",
+    "omdbRuntime": "71 min",
+    "omdbRating": "Approved",
+    "omdbDescription": "Two friends pick up a psychopathic escaped convict who tells them that he intends to murder them when the ride is over."
+  },
+  "rififi|1955": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/heVdAFNZUxXVmO6jiJcEHCvI5lK.jpg",
+    "year": "1955",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "_cachedAt": "2026-12-05T18:35:44.887Z",
+    "_omdbTried": true,
+    "omdbDirector": "Jules Dassin",
+    "omdbRuntime": "118 min",
+    "omdbRating": "Not Rated",
+    "omdbDescription": "Four men plan a technically perfect crime, but the human element intervenes..."
+  },
+  "dirty rotten scoundrels|1988": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/3176xH21fSetstKpEtAD1giHbyT.jpg",
+    "year": "1988",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "_cachedAt": "2026-12-05T18:35:48.021Z",
+    "_omdbTried": true,
+    "omdbDirector": "Frank Oz",
+    "omdbRuntime": "110 min",
+    "omdbRating": "PG",
+    "omdbDescription": "Two con men try to settle their rivalry by betting on who can swindle a young American heiress out of fifty thousand dollars first."
+  },
+  "billion dollar brain|1967": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/igCZbIKbYJijEhMVYwUD9MooApa.jpg",
+    "year": "1967",
+    "genres": [
+      "Thriller"
+    ],
+    "_cachedAt": "2026-12-05T18:35:49.077Z",
+    "_omdbTried": true,
+    "omdbDirector": "Ken Russell",
+    "omdbRuntime": "111 min",
+    "omdbRating": "Approved",
+    "omdbDescription": "British spy-turned-detective Harry Palmer stumbles upon an oil tycoon's plot to overthrow Communism using a supercomputer."
+  },
+  "dressed to kill|1980": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/oy1m5dd44foNrxV8U9l6Walx82V.jpg",
+    "year": "1980",
+    "genres": [
+      "Thriller",
+      "Mystery",
+      "Horror"
+    ],
+    "_cachedAt": "2026-12-05T18:35:51.133Z",
+    "_omdbTried": true,
+    "omdbDirector": "Brian De Palma",
+    "omdbRuntime": "104 min",
+    "omdbRating": "R",
+    "omdbDescription": "A mysterious blonde woman kills one of the patients of a psychiatrist and then goes after the high-class hooker who witnessed the murder."
+  },
+  "the holiday: 20th anniversary (2006)|2006": {
+    "_tried": true,
+    "_cachedAt": "2026-12-05T18:35:36.603Z",
+    "_omdbTried": true,
+    "omdbPoster": "https://m.media-amazon.com/images/M/MV5BZmEwNDg0M2QtMDdiNy00YTliLTk4ZjctOThjZjczODVmMTdkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "omdbDirector": "Nancy Meyers",
+    "omdbYear": "2006",
+    "omdbRuntime": "136 min",
+    "omdbRating": "PG-13",
+    "omdbGenres": [
+      "Comedy",
+      "Romance"
+    ],
+    "omdbDescription": "Amanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decide to swap houses for two weeks at Christmas - both trying to forget their troubled love lives, until love finds them anyway."
   }
 }

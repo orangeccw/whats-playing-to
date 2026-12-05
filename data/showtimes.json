@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "cinemas": {
     "fox": {
       "name": "Fox Theatre",
@@ -105,13 +105,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-04",
-          "tm": "06:30",
-          "id": "650665",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=650665~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        },
         {
           "c": "hotdocs",
           "dt": "2027-01-03",
@@ -222,7 +215,7 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-04",
+          "dt": "2026-12-05",
           "tm": "15:00"
         },
         {
@@ -232,7 +225,27 @@
         },
         {
           "c": "kingsway",
+          "dt": "2026-12-07",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
           "dt": "2026-12-08",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-09",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-10",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-11",
           "tm": "15:00"
         }
       ]
@@ -289,16 +302,6 @@
         "Fantasy"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "18:50"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-05",
@@ -527,11 +530,6 @@
       "showtimes": [
         {
           "c": "fox",
-          "dt": "2026-12-04",
-          "url": "https://www.foxtheatre.ca/movies/club-kid/"
-        },
-        {
-          "c": "fox",
           "dt": "2026-12-05",
           "url": "https://www.foxtheatre.ca/movies/club-kid/"
         },
@@ -593,19 +591,6 @@
       ]
     },
     {
-      "title": "Moulin Rouge! w/ Live Performance from BoylesqueTO",
-      "description": "Join us and Toronto&#8217;s own BoylesqueTO, as they bring their signature style to the Fox stage with a live burlesque performance inspired by the 2001 musical mash hit &#8220;Moulin Rouge!&#8221; A celebration of love and creative inspiration takes place in the infamous, gaudy and glamorous Parisian nightclub, at the cusp of the 20th century. A ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/10/moulin_rouge_tmdb-2kjm5cuzriu5yoanuowrbjcrl9l_thumb.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-12-04",
-          "url": "https://www.foxtheatre.ca/movies/moulin-rouge-w-live-performance-from-boylesqueto/"
-        }
-      ]
-    },
-    {
       "title": "La Bola Negra",
       "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
       "poster": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
@@ -618,21 +603,6 @@
         "War"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "18:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "21:20"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-05",
@@ -972,11 +942,6 @@
       "showtimes": [
         {
           "c": "fox",
-          "dt": "2026-12-04",
-          "url": "https://www.foxtheatre.ca/movies/the-fox/"
-        },
-        {
-          "c": "fox",
           "dt": "2026-12-06",
           "url": "https://www.foxtheatre.ca/movies/the-fox/"
         },
@@ -989,46 +954,6 @@
           "c": "fox",
           "dt": "2026-12-08",
           "url": "https://www.foxtheatre.ca/movies/the-fox/"
-        }
-      ]
-    },
-    {
-      "title": "The Great Experiment",
-      "description": "John Morning, rich, without family, dreams of things that might have been. He discovers a poverty-stricken woman who is fatally injured, takes her to her home in the slum district, where she dies, and John Morning assumes charge o...",
-      "poster": "https://m.media-amazon.com/images/M/MV5BZDQyZmI0OWQtNzNjNy00OTNmLWJlYjgtODkzZDU4MDY2YzExXkEyXkFqcGdeQXVyMDUyOTUyNQ@@._V1_SX300.jpg",
-      "director": "Tom Santschi",
-      "year": "1915",
-      "genres": [
-        "Drama"
-      ],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-04",
-          "tm": "11:30",
-          "id": "666560",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666560~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
-      "title": "Monty Python's Life of Brian",
-      "description": "Born on the original Christmas day in the stable next door to Jesus Christ, Brian of Nazareth spends his life being mistaken for the messiah.",
-      "poster": "https://image.tmdb.org/t/p/w500/lSSA64WF0M0BXnjwr2quMh6shCl.jpg",
-      "director": "Terry Jones",
-      "year": "1979",
-      "runtime": "94 min",
-      "rating": "R",
-      "genres": [
-        "Comedy"
-      ],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-04",
-          "tm": "14:30",
-          "id": "667304",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=667304~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
         }
       ]
     },
@@ -1541,16 +1466,6 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-04",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-04",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-12-05",
           "tm": "15:00"
         },
@@ -1607,6 +1522,16 @@
         {
           "c": "kingsway",
           "dt": "2026-12-10",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-11",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-11",
           "tm": "19:00"
         }
       ]
@@ -1755,21 +1680,6 @@
         "Fantasy"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "18:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "21:50"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-05",
@@ -2021,12 +1931,6 @@
       "showtimes": [
         {
           "c": "revue",
-          "dt": "2026-12-04",
-          "tm": "18:45",
-          "url": "https://revuecinema.ca/films/rental-event-the-great-canadian-comedy-film-festival/"
-        },
-        {
-          "c": "revue",
           "dt": "2026-12-05",
           "tm": "18:45",
           "url": "https://revuecinema.ca/films/rental-event-the-great-canadian-comedy-film-festival/"
@@ -2039,12 +1943,6 @@
       "poster": "https://revuecinema.ca/wp-content/uploads/2024/08/die_hard_tmdb-yfihwxqcmqcabr31qm6y8gt6ayv.jpg",
       "genres": [],
       "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-04",
-          "tm": "21:30",
-          "url": "https://revuecinema.ca/films/drunken-cinema-die-hard-1988/"
-        },
         {
           "c": "revue",
           "dt": "2026-12-05",
@@ -2066,12 +1964,6 @@
         "Action"
       ],
       "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-04",
-          "tm": "15:00",
-          "url": "https://revuecinema.ca/films/godzilla-minus-zero/"
-        },
         {
           "c": "revue",
           "dt": "2026-12-06",
@@ -2109,16 +2001,6 @@
         "Horror"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "21:45"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-05",
@@ -2381,21 +2263,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "21:30"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-05",
           "tm": "01:00"
         },
@@ -2533,63 +2400,6 @@
           "c": "carlton",
           "dt": "2026-12-10",
           "tm": "21:30"
-        }
-      ]
-    },
-    {
-      "title": "Beat the Devil",
-      "description": "On their way to Africa are a group of rogues who hope to get rich there, and a seemingly innocent British couple. They meet and things happen...",
-      "poster": "https://image.tmdb.org/t/p/w500/jztp9bhYDGAMK7WgvLA3mmzLseN.jpg",
-      "director": "John Huston",
-      "year": "1953",
-      "runtime": "89 min",
-      "rating": "Approved",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Crime"
-      ],
-      "showtimes": [
-        {
-          "c": "kingsway",
-          "dt": "2026-12-04",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-06",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-08",
-          "tm": "19:00"
-        }
-      ]
-    },
-    {
-      "title": "Mulholland Drive",
-      "description": "After a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality.",
-      "poster": "https://image.tmdb.org/t/p/w500/x7A59t6ySylr1L7aubOQEA480vM.jpg",
-      "director": "David Lynch",
-      "year": "2001",
-      "runtime": "147 min",
-      "rating": "R",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Mystery"
-      ],
-      "showtimes": [
-        {
-          "c": "kingsway",
-          "dt": "2026-12-06",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-10",
-          "tm": "20:45"
         }
       ]
     },
@@ -2731,21 +2541,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "21:25"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-05",
@@ -2904,21 +2699,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "18:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "21:55"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-05",
           "tm": "01:00"
         },
@@ -3072,21 +2852,6 @@
         "Fantasy"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "18:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "21:40"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-05",
@@ -3243,21 +3008,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-04",
-          "tm": "21:35"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-05",
@@ -3587,13 +3337,6 @@
       "showtimes": [
         {
           "c": "paradise",
-          "dt": "2026-12-04",
-          "tm": "13:30",
-          "id": "732926",
-          "url": "https://paradiseonbloor.com/purchase/732926/"
-        },
-        {
-          "c": "paradise",
           "dt": "2026-12-05",
           "tm": "12:30",
           "id": "732929",
@@ -3605,6 +3348,27 @@
           "tm": "21:30",
           "id": "690555",
           "url": "https://paradiseonbloor.com/purchase/690555/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-12-07",
+          "tm": "15:00",
+          "id": "742591",
+          "url": "https://paradiseonbloor.com/purchase/742591/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-12-07",
+          "tm": "18:00",
+          "id": "743395",
+          "url": "https://paradiseonbloor.com/purchase/743395/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-12-07",
+          "tm": "20:30",
+          "id": "742601",
+          "url": "https://paradiseonbloor.com/purchase/742601/"
         }
       ]
     },
@@ -3665,13 +3429,516 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-04",
+          "dt": "2026-12-11",
           "tm": "19:00"
+        }
+      ]
+    },
+    {
+      "title": "Don’t Be So Political: DIRTY PRETTY THINGS (2002)",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/dirty_pretty_things_tmdb-nwpxoqb1stdq8ji3rqawcg1fgs9-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-13",
+          "tm": "19:00",
+          "url": "https://revuecinema.ca/films/dont-be-so-political-dirty-pretty-things-2002/"
+        }
+      ]
+    },
+    {
+      "title": "Pandora's Box: 4K Restoration!",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "paradise",
+          "dt": "2026-12-06",
+          "tm": "14:00",
+          "id": "685664",
+          "url": "https://paradiseonbloor.com/purchase/685664/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-12-06",
+          "tm": "18:00",
+          "id": "713788",
+          "url": "https://paradiseonbloor.com/purchase/713788/"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-12-06",
+          "tm": "20:45",
+          "id": "698600",
+          "url": "https://paradiseonbloor.com/purchase/698600/"
+        }
+      ]
+    },
+    {
+      "title": "The Holiday: 20th Anniversary (2006)",
+      "description": "Amanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decide to swap houses for two weeks at Christmas - both trying to forget their troubled love lives, until love finds them anyway.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmEwNDg0M2QtMDdiNy00YTliLTk4ZjctOThjZjczODVmMTdkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "director": "Nancy Meyers",
+      "year": "2006",
+      "runtime": "136 min",
+      "rating": "PG-13",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "12:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "15:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "18:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "21:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "12:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "15:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "18:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "21:30"
+        }
+      ]
+    },
+    {
+      "title": "Elf (2003)",
+      "description": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit.",
+      "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "director": "Jon Favreau",
+      "year": "2003",
+      "runtime": "97 min",
+      "rating": "PG",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "12:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "15:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "18:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "12:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "15:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "18:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "21:45"
+        }
+      ]
+    },
+    {
+      "title": "The Thing (1982)",
+      "description": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+      "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+      "director": "John Carpenter",
+      "year": "1982",
+      "runtime": "109 min",
+      "rating": "R",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "13:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "16:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "19:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-11",
+          "tm": "21:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "13:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "16:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "19:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-12",
+          "tm": "21:50"
+        }
+      ]
+    },
+    {
+      "title": "Evenings on the Farm Near Dikanka",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/yBzyHEDJyA0BwTUd2kSo8TnNLIt.jpg",
+      "year": "1961",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-06",
+          "tm": "13:30"
+        }
+      ]
+    },
+    {
+      "title": "Flow",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+      "year": "2024",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-06",
+          "tm": "13:30"
         },
         {
           "c": "kingsway",
           "dt": "2026-12-06",
           "tm": "19:00"
+        }
+      ]
+    },
+    {
+      "title": "The Man Who Would Be KIngs",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-05",
+          "tm": "16:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-05",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Kiss Me Deadly",
+      "description": "A doomed hitchhiker pulls a tough private investigator into a deadly whirlpool of intrigue.",
+      "poster": "https://image.tmdb.org/t/p/w500/z7me91nrpWLHY1mZOB2v20cK0zY.jpg",
+      "director": "Robert Aldrich",
+      "year": "1955",
+      "runtime": "106 min",
+      "rating": "Approved",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-05",
+          "tm": "17:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-05",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "The Hitch Hiker",
+      "description": "Two friends pick up a psychopathic escaped convict who tells them that he intends to murder them when the ride is over.",
+      "poster": "https://image.tmdb.org/t/p/w500/9ORvQWC2o0FwIEl6zYU1jw9qH0X.jpg",
+      "director": "Ida Lupino",
+      "year": "1953",
+      "runtime": "71 min",
+      "rating": "Approved",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-06",
+          "tm": "17:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-06",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Rififi",
+      "description": "Four men plan a technically perfect crime, but the human element intervenes...",
+      "poster": "https://image.tmdb.org/t/p/w500/heVdAFNZUxXVmO6jiJcEHCvI5lK.jpg",
+      "director": "Jules Dassin",
+      "year": "1955",
+      "runtime": "118 min",
+      "rating": "Not Rated",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-08",
+          "tm": "18:45"
+        }
+      ]
+    },
+    {
+      "title": "Nights of Cabiria",
+      "description": "A waifish prostitute wanders the streets of Rome looking for true love but finds only heartbreak.",
+      "poster": "https://image.tmdb.org/t/p/w500/xF4oCG3PLNbcrtPZbqB3BtkIbKg.jpg",
+      "director": "Federico Fellini",
+      "year": "1957",
+      "runtime": "110 min",
+      "rating": "Not Rated",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-09",
+          "tm": "18:45"
+        }
+      ]
+    },
+    {
+      "title": "The Bicycle Thieves",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/fGvWNHxCaYX4UgnByZXytPjZRzP.jpg",
+      "year": "1948",
+      "genres": [
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-10",
+          "tm": "19:00"
+        }
+      ]
+    },
+    {
+      "title": "Dirty Rotten Scoundrels",
+      "description": "Two con men try to settle their rivalry by betting on who can swindle a young American heiress out of fifty thousand dollars first.",
+      "poster": "https://image.tmdb.org/t/p/w500/3176xH21fSetstKpEtAD1giHbyT.jpg",
+      "director": "Frank Oz",
+      "year": "1988",
+      "runtime": "110 min",
+      "rating": "PG",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-06",
+          "tm": "17:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-06",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Billion Dollar Brain",
+      "description": "British spy-turned-detective Harry Palmer stumbles upon an oil tycoon's plot to overthrow Communism using a supercomputer.",
+      "poster": "https://image.tmdb.org/t/p/w500/igCZbIKbYJijEhMVYwUD9MooApa.jpg",
+      "director": "Ken Russell",
+      "year": "1967",
+      "runtime": "111 min",
+      "rating": "Approved",
+      "genres": [
+        "Thriller"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-05",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-09",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "The Outlaw",
+      "description": "Avenging his murdered family, a Missouri farmer hunts down brutal Union soldiers.",
+      "poster": "https://image.tmdb.org/t/p/w500/92BZIFPbyCPNhExyFScxA3xF1dy.jpg",
+      "director": "Clint Eastwood",
+      "year": "1976",
+      "runtime": "135 min",
+      "rating": "PG",
+      "genres": [
+        "Western"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-08",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-11",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "Dressed to Kill",
+      "description": "A mysterious blonde woman kills one of the patients of a psychiatrist and then goes after the high-class hooker who witnessed the murder.",
+      "poster": "https://image.tmdb.org/t/p/w500/oy1m5dd44foNrxV8U9l6Walx82V.jpg",
+      "director": "Brian De Palma",
+      "year": "1980",
+      "runtime": "104 min",
+      "rating": "R",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Horror"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-06",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-10",
+          "tm": "20:45"
         }
       ]
     }
