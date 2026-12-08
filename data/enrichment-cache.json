@@ -7569,5 +7569,89 @@
       "Romance"
     ],
     "omdbDescription": "Amanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decide to swap houses for two weeks at Christmas - both trying to forget their troubled love lives, until love finds them anyway."
+  },
+  "the debut|2026": {
+    "_tried": true,
+    "year": "2026",
+    "genres": [
+      "Music",
+      "Comedy",
+      "Drama"
+    ],
+    "_cachedAt": "2026-12-08T21:41:44.054Z",
+    "_omdbTried": true,
+    "omdbDirector": "Gene Cajayon",
+    "omdbRuntime": "88 min",
+    "omdbRating": "R"
+  },
+  "ink|2026": {
+    "_tried": true,
+    "year": "2026",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "_cachedAt": "2026-12-08T21:41:45.117Z",
+    "_omdbTried": true,
+    "omdbDirector": "Yashasvi Juyal",
+    "omdbRuntime": "127 min"
+  },
+  "silent revue: the student of prague – 100th anniversary screening!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-08T21:41:46.188Z",
+    "_omdbTried": true
+  },
+  "revue film society: strangers on a train – 75th anniversary screening!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-08T21:41:47.257Z",
+    "_omdbTried": true
+  },
+  "free members-only screening: trailer trash: mad science|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-08T21:41:48.317Z",
+    "_omdbTried": true
+  },
+  "psych-out cinema:  the night before (2015)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-08T21:41:49.381Z",
+    "_omdbTried": true
+  },
+  "paid in sweat: the color of money – 40th anniversary screening!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-08T21:41:50.448Z",
+    "_omdbTried": true
+  },
+  "nightmare alley: the day of the beast (1995)  – 4k restoration!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-08T21:41:51.511Z",
+    "_omdbTried": true
+  },
+  "bitter christmas|2026": {
+    "_tried": true,
+    "year": "2026",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "_cachedAt": "2026-12-08T21:41:52.587Z",
+    "_omdbTried": true,
+    "omdbDirector": "Pedro Almodóvar",
+    "omdbRuntime": "111 min",
+    "omdbRating": "R",
+    "omdbDescription": "In 2004, an ad director faces a turbulent Christmas weekend. In 2026, a filmmaker turns her story into a screenplay, blurring the lines between reality, fiction, and the people closest to him."
+  },
+  "angels in america — part 1: millennium approaches|2021": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/qZBp3rgQEE4sGBJkDySIOKcwq2O.jpg",
+    "year": "2021",
+    "genres": [
+      "Drama",
+      "TV Movie",
+      "Music"
+    ],
+    "_cachedAt": "2026-12-08T21:41:53.650Z",
+    "_omdbTried": true,
+    "omdbDirector": "Arnaud Desplechin",
+    "omdbRuntime": "145 min"
   }
 }
