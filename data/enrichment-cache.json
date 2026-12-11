@@ -7391,7 +7391,7 @@
     "_tried": true,
     "poster": "https://image.tmdb.org/t/p/w500/8cABaM3PTv3bHkUDashfHvEdelc.jpg",
     "year": "2026",
-    "_cachedAt": "2026-12-04T07:03:57.627Z",
+    "_cachedAt": "2026-12-11T03:00:05.676Z",
     "_omdbTried": true,
     "omdbDirector": "Macario De Souza",
     "omdbRuntime": "88 min",
@@ -7653,5 +7653,92 @@
     "_omdbTried": true,
     "omdbDirector": "Arnaud Desplechin",
     "omdbRuntime": "145 min"
+  },
+  "the sound of music sing-along!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-11T02:59:57.253Z",
+    "_omdbTried": true
+  },
+  "new year&#8217;s eve at the fox! the poseidon adventure|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-11T02:59:58.304Z",
+    "_omdbTried": true
+  },
+  "we really like her: lady bird (2017)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-11T02:59:59.348Z",
+    "_omdbTried": true
+  },
+  "all i want for christmas is you: the family stone (2005) – presented on 35mm!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-11T03:00:00.403Z",
+    "_omdbTried": true
+  },
+  "the best little whorehouse in texas|1982": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/yw3PNR3NVeKKfLWv8SgFQnXoHZh.jpg",
+    "year": "1982",
+    "genres": [
+      "Comedy"
+    ],
+    "_cachedAt": "2026-12-11T03:00:01.460Z",
+    "_omdbTried": true,
+    "omdbDirector": "Colin Higgins",
+    "omdbRuntime": "114 min",
+    "omdbRating": "R",
+    "omdbDescription": "A town's Sheriff and regular patron of a historical whorehouse fights to keep it running when a television reporter targets it as the Devil's playhouse."
+  },
+  "george michael: the faith tour|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+    "year": "2026",
+    "genres": [
+      "Music",
+      "Documentary"
+    ],
+    "_cachedAt": "2026-12-11T03:00:02.510Z",
+    "_omdbTried": true,
+    "omdbDirector": "David Austin",
+    "omdbRuntime": "113 min",
+    "omdbDescription": "Restored concert film featuring George Michael's 1988 Faith Tour performances at Palais Omnisports de Paris-Bercy, captured on 35mm over two nights during the European leg of the tour."
+  },
+  "the invite|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+    "year": "2026",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "_cachedAt": "2026-12-11T03:00:03.569Z",
+    "_omdbTried": true,
+    "omdbDirector": "Olivia Wilde",
+    "omdbRuntime": "107 min",
+    "omdbRating": "R",
+    "omdbDescription": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places."
+  },
+  "dune: part three|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+    "year": "2026",
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "_cachedAt": "2026-12-11T03:00:04.626Z",
+    "_omdbTried": true,
+    "omdbDirector": "Denis Villeneuve",
+    "omdbDescription": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see."
+  },
+  "jimi plays berkeley starts|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-11T03:00:06.722Z",
+    "_omdbTried": true
+  },
+  "naza starts|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-11T03:00:07.768Z",
+    "_omdbTried": true
   }
 }
