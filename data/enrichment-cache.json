@@ -4216,7 +4216,7 @@
       "Family",
       "Fantasy"
     ],
-    "_cachedAt": "2026-12-05T18:35:40.746Z",
+    "_cachedAt": "2026-12-13T01:45:31.960Z",
     "_omdbTried": true
   },
   "clearcut (restoration)|1991": {
@@ -7454,7 +7454,7 @@
       "Fantasy",
       "Romance"
     ],
-    "_cachedAt": "2026-12-05T18:35:39.717Z",
+    "_cachedAt": "2026-12-13T01:45:33.067Z",
     "_omdbTried": true
   },
   "the man who would be kings|": {
@@ -7518,7 +7518,7 @@
       "Comedy",
       "Crime"
     ],
-    "_cachedAt": "2026-12-05T18:35:48.021Z",
+    "_cachedAt": "2026-12-13T01:45:34.122Z",
     "_omdbTried": true,
     "omdbDirector": "Frank Oz",
     "omdbRuntime": "110 min",
@@ -7740,5 +7740,152 @@
     "_tried": true,
     "_cachedAt": "2026-12-11T03:00:07.768Z",
     "_omdbTried": true
+  },
+  "sorcerer|1977": {
+    "_tried": true,
+    "year": "1977",
+    "genres": [
+      "Thriller",
+      "Adventure",
+      "Action"
+    ],
+    "_cachedAt": "2026-12-13T01:45:18.088Z",
+    "_omdbTried": true,
+    "omdbDirector": "William Friedkin",
+    "omdbRuntime": "121 min",
+    "omdbRating": "PG"
+  },
+  "elsinore|2026": {
+    "_tried": true,
+    "year": "2026",
+    "genres": [
+      "Drama"
+    ],
+    "_cachedAt": "2026-12-13T01:45:19.154Z",
+    "_omdbTried": true,
+    "omdbDirector": "Simon Stone",
+    "omdbRuntime": "111 min",
+    "omdbRating": "R"
+  },
+  "i play rocky – presented on 35mm!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:20.213Z",
+    "_omdbTried": true
+  },
+  "christmas classics: a christmas story (1983) – new 4k restoration!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:21.268Z",
+    "_omdbTried": true
+  },
+  "all i want for christmas is you: love actually (2003)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:22.369Z",
+    "_omdbTried": true
+  },
+  "the midnight revue: christine (1983)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:23.432Z",
+    "_omdbTried": true
+  },
+  "black belt cinema: above the law (1988) – presented on 35mm!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:24.495Z",
+    "_omdbTried": true
+  },
+  "double feature: the seven-per-cent solution + sherlock holmes faces death|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:25.554Z",
+    "_omdbTried": true
+  },
+  "scandal|2003": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/gZvty1tG2NFfaLMYks2o0tPEUvz.jpg",
+    "year": "2003",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "_cachedAt": "2026-12-13T01:45:26.612Z",
+    "_omdbTried": true,
+    "omdbDirector": "Je-yong Lee",
+    "omdbRuntime": "124 min",
+    "omdbDescription": "In late-1700s Korea, Lady Cho challenges playboy Lord Jo-won to seduce and sleep with her husband's young virgin concubine and agrees to sleep with him if he succeeds."
+  },
+  "tokyo godfathers (2003)|2003": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+    "year": "2003",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Comedy"
+    ],
+    "_cachedAt": "2026-12-13T01:45:27.667Z",
+    "_omdbTried": true,
+    "omdbDirector": "Shogo Furuya",
+    "omdbRuntime": "92 min",
+    "omdbRating": "PG-13",
+    "omdbDescription": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents."
+  },
+  "it's a wonderful life: 80th anniversary (1946)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:15.810Z"
+  },
+  "drag on film: gremlins (1984)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:29.821Z",
+    "_omdbTried": true
+  },
+  "gremlins (1984)|1984": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+    "year": "1984",
+    "genres": [
+      "Fantasy",
+      "Horror",
+      "Comedy"
+    ],
+    "_cachedAt": "2026-12-13T01:45:30.898Z",
+    "_omdbTried": true,
+    "omdbDirector": "Joe Dante",
+    "omdbRuntime": "106 min",
+    "omdbRating": "PG",
+    "omdbDescription": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town."
+  },
+  "naza free screening|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:35.176Z",
+    "_omdbTried": true
+  },
+  "jimi plays berkeley|2003": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/tP5GNIN8bju97TPLZr9tIWLhMnr.jpg",
+    "year": "2003",
+    "genres": [
+      "Music",
+      "Documentary"
+    ],
+    "_cachedAt": "2026-12-13T01:45:36.289Z",
+    "_omdbTried": true,
+    "omdbDirector": "Peter Pilafian",
+    "omdbRuntime": "55 min",
+    "omdbRating": "Not Rated",
+    "omdbDescription": "A record of singer Jimi Hendrix' concert in Berkeley, California, in 1970."
+  },
+  "it's a wonderful life: 80th anniversary (1946)|1947": {
+    "_tried": true,
+    "_cachedAt": "2026-12-13T01:45:28.747Z",
+    "_omdbTried": true,
+    "omdbPoster": "https://m.media-amazon.com/images/M/MV5BMDM4OWFhYjEtNTE5Yy00NjcyLTg5N2UtZDQwNDZlYjlmNDU5XkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+    "omdbDirector": "Frank Capra",
+    "omdbYear": "1947",
+    "omdbRuntime": "130 min",
+    "omdbRating": "PG",
+    "omdbGenres": [
+      "Drama",
+      "Family",
+      "Fantasy"
+    ],
+    "omdbDescription": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life."
   }
 }
