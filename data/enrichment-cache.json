@@ -8170,5 +8170,58 @@
     "omdbRuntime": "98 min",
     "omdbRating": "R",
     "omdbDescription": "A car salesman's inept crime falls apart due to his and his henchmen's bungling and the persistent police work of a dogged detective."
+  },
+  "suspiria|1977": {
+    "_tried": true,
+    "year": "1977",
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "_cachedAt": "2026-12-17T16:13:10.798Z",
+    "_omdbTried": true,
+    "omdbDirector": "Dario Argento",
+    "omdbRuntime": "92 min",
+    "omdbRating": "R"
+  },
+  "green room|2016": {
+    "_tried": true,
+    "year": "2016",
+    "genres": [
+      "Horror",
+      "Crime",
+      "Thriller"
+    ],
+    "_cachedAt": "2026-12-17T16:13:11.900Z",
+    "_omdbTried": true,
+    "omdbDirector": "Jeremy Saulnier",
+    "omdbRuntime": "95 min",
+    "omdbRating": "R"
+  },
+  "the perfect date: it’s a wonderful life – 80th anniversary screening!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-17T16:13:13.028Z",
+    "_omdbTried": true
+  },
+  "closed for the holiday|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-17T16:13:14.101Z",
+    "_omdbTried": true
+  },
+  "elf|2003": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+    "year": "2003",
+    "genres": [
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "_cachedAt": "2026-12-17T16:13:15.201Z",
+    "_omdbTried": true,
+    "omdbDirector": "Jon Favreau",
+    "omdbRuntime": "97 min",
+    "omdbRating": "PG",
+    "omdbDescription": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit."
   }
 }
