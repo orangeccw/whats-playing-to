@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-22",
   "cinemas": {
     "fox": {
       "name": "Fox Theatre",
@@ -221,56 +221,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "12:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "15:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "12:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "15:35"
-        },
-        {
-          "c": "fox",
-          "dt": "2026-12-21",
-          "url": "https://www.foxtheatre.ca/movies/wildwood/"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "12:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "15:35"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-22",
           "tm": "02:00"
         },
@@ -336,18 +286,6 @@
       "showtimes": [
         {
           "c": "fox",
-          "dt": "2026-12-19",
-          "url": "https://www.foxtheatre.ca/movies/die-hard/"
-        },
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-19",
-          "tm": "12:00",
-          "id": "666693",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666693~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        },
-        {
-          "c": "fox",
           "dt": "2026-12-23",
           "url": "https://www.foxtheatre.ca/movies/die-hard/"
         }
@@ -368,91 +306,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "13:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "16:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "21:50"
-        },
-        {
-          "c": "fox",
-          "dt": "2026-12-20",
-          "url": "https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-york/"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "13:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "16:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "21:50"
-        },
-        {
-          "c": "fox",
-          "dt": "2026-12-21",
-          "url": "https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-york/"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "13:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "16:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "21:50"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-22",
           "tm": "01:00"
         },
@@ -515,59 +368,126 @@
           "c": "carlton",
           "dt": "2026-12-24",
           "tm": "16:00"
-        }
-      ]
-    },
-    {
-      "title": "Tokyo Godfathers",
-      "description": "“A beautiful, hilarious movie and one that cemented Kon Satoshi as a visionary and narrative master.” &#8211; Nerdist Next up in our &#8220;Drawn In&#8221; series is Kon Satoshi&#8217;s exuberant fable about three homeless misfits who discover an abandoned newborn on Christmas Eve. From there, a makeshift family is formed to care for the mystery foundling ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/11/tmdb-spc66btzqlzurdpkisdyz5hvxgc_thumb.jpg",
-      "director": "Shogo Furuya",
-      "year": "2003",
-      "runtime": "92 min",
-      "rating": "PG-13",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Comedy"
-      ],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-12-20",
-          "url": "https://www.foxtheatre.ca/movies/tokyo-godfathers/"
         },
         {
-          "c": "fox",
-          "dt": "2026-12-21",
-          "url": "https://www.foxtheatre.ca/movies/tokyo-godfathers/"
-        }
-      ]
-    },
-    {
-      "title": "The Muppet Christmas Carol",
-      "description": "The Muppets put their spin on the tale of an elder, Christmas-hating miser who is visited by spirits who foretell his future and share secrets from his past and present, which helps change his view on life.",
-      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
-      "director": "Brian Henson",
-      "year": "1992",
-      "runtime": "85 min",
-      "rating": "G",
-      "genres": [
-        "Music",
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-12-19",
-          "url": "https://www.foxtheatre.ca/movies/the-muppet-christmas-carol/"
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "01:00"
         },
         {
-          "c": "fox",
-          "dt": "2026-12-22",
-          "url": "https://www.foxtheatre.ca/movies/the-muppet-christmas-carol/"
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "16:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "18:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "21:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "13:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "16:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "18:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "21:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "13:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "16:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "18:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "21:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "13:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "16:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "18:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "21:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "13:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "16:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "18:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "21:30"
         }
       ]
     },
@@ -581,13 +501,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-19",
-          "tm": "06:30",
-          "id": "641945",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=641945~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        },
         {
           "c": "hotdocs",
           "dt": "2026-12-27",
@@ -605,66 +518,6 @@
       ]
     },
     {
-      "title": "The Shop Around the Corner",
-      "description": "Two employees at a gift shop can barely stand each other, without realizing that they are falling in love through the post as each other's anonymous pen pal.",
-      "poster": "https://image.tmdb.org/t/p/w500/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
-      "director": "Ernst Lubitsch",
-      "year": "1940",
-      "runtime": "99 min",
-      "rating": "Approved",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-19",
-          "tm": "09:30",
-          "id": "666569",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666569~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
-      "title": "Home Alone",
-      "description": "Alex Pruitt, an 8-year-old boy living in Chicago, must fend off four international criminals who are seeking a top-secret microchip in his toy car.",
-      "poster": "https://image.tmdb.org/t/p/w500/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
-      "director": "Raja Gosnell",
-      "year": "1997",
-      "runtime": "102 min",
-      "rating": "PG",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-20",
-          "tm": "06:00",
-          "id": "666570",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666570~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
-      "title": "It's a Wonderful Life - 80th Anniversary",
-      "description": "",
-      "poster": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-20",
-          "tm": "08:45",
-          "id": "666691",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666691~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
       "title": "Once Upon a Time in the Middle East",
       "description": "Xu Fu worked as head chef of a Chinese restaurant in Middle East, running the Dragon Restaurant with manager Ma Junsheng.",
       "poster": "https://image.tmdb.org/t/p/w500/uS5RSCYHw9DJFZ0mMLJaPnuKNjA.jpg",
@@ -676,13 +529,6 @@
         "War"
       ],
       "showtimes": [
-        {
-          "c": "hotdocs",
-          "dt": "2026-12-20",
-          "tm": "12:00",
-          "id": "666568",
-          "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=666568~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        },
         {
           "c": "hotdocs",
           "dt": "2026-12-26",
@@ -891,36 +737,6 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-20",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-20",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-21",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-21",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-12-22",
           "tm": "15:00"
         },
@@ -957,6 +773,36 @@
         {
           "c": "kingsway",
           "dt": "2026-12-25",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
           "tm": "19:00"
         },
         {
@@ -982,11 +828,6 @@
       "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/11/home_alone_tmdb-ontsipz8r3blibdkfptsduhtdll_thumb.jpg",
       "genres": [],
       "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-12-20",
-          "url": "https://www.foxtheatre.ca/movies/klassic-kidz-home-alone/"
-        },
         {
           "c": "fox",
           "dt": "2026-12-23",
@@ -1041,21 +882,6 @@
       "showtimes": [
         {
           "c": "fox",
-          "dt": "2026-12-19",
-          "url": "https://www.foxtheatre.ca/movies/wild-horse-nine/"
-        },
-        {
-          "c": "fox",
-          "dt": "2026-12-20",
-          "url": "https://www.foxtheatre.ca/movies/wild-horse-nine/"
-        },
-        {
-          "c": "fox",
-          "dt": "2026-12-21",
-          "url": "https://www.foxtheatre.ca/movies/wild-horse-nine/"
-        },
-        {
-          "c": "fox",
           "dt": "2026-12-22",
           "url": "https://www.foxtheatre.ca/movies/wild-horse-nine/"
         },
@@ -1101,26 +927,6 @@
       "showtimes": [
         {
           "c": "fox",
-          "dt": "2026-12-19",
-          "url": "https://www.foxtheatre.ca/movies/minotaur/"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "18:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-20",
-          "tm": "18:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-21",
-          "tm": "18:30"
-        },
-        {
-          "c": "fox",
           "dt": "2026-12-22",
           "url": "https://www.foxtheatre.ca/movies/minotaur/"
         },
@@ -1148,6 +954,21 @@
           "c": "kingsway",
           "dt": "2026-12-25",
           "tm": "18:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "18:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "18:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "18:30"
         }
       ]
     },
@@ -1169,20 +990,6 @@
           "c": "fox",
           "dt": "2026-12-22",
           "url": "https://www.foxtheatre.ca/movies/panic-room/"
-        }
-      ]
-    },
-    {
-      "title": "Stompbox: THE SATURDAY MORNING ALL-YOU-CAN-EAT CEREAL CARTOON PARTY (CHRISTMAS EDITION)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2024/09/Cartoon-Party-Xmas-1-768x517.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-19",
-          "tm": "10:00",
-          "url": "https://revuecinema.ca/films/stompbox-the-saturday-morning-all-you-can-eat-cereal-cartoon-party-christmas-edition/"
         }
       ]
     },
@@ -1244,46 +1051,6 @@
         "Sci-Fi"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "21:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "18:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "21:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "18:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "21:30"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-22",
@@ -1436,6 +1203,12 @@
       ],
       "showtimes": [
         {
+          "c": "revue",
+          "dt": "2026-12-29",
+          "tm": "18:30",
+          "url": "https://revuecinema.ca/films/george-michael-the-faith-tour/"
+        },
+        {
           "c": "hotdocs",
           "dt": "2027-01-16",
           "tm": "12:00",
@@ -1464,126 +1237,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "12:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "13:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "15:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "16:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "19:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "12:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "13:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "15:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "16:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "19:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "12:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "13:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "15:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "16:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "19:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-22",
           "tm": "02:00"
         },
@@ -1695,7 +1348,17 @@
         {
           "c": "carlton",
           "dt": "2026-12-25",
+          "tm": "17:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
           "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "20:20"
         },
         {
           "c": "carlton",
@@ -1715,7 +1378,17 @@
         {
           "c": "carlton",
           "dt": "2026-12-26",
+          "tm": "14:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
           "tm": "15:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "17:10"
         },
         {
           "c": "carlton",
@@ -1725,6 +1398,126 @@
         {
           "c": "carlton",
           "dt": "2026-12-26",
+          "tm": "21:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "12:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "14:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "15:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "17:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "20:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "21:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "12:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "14:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "15:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "17:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "20:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "21:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "12:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "14:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "15:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "17:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "20:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
           "tm": "21:40"
         }
       ]
@@ -1807,12 +1600,6 @@
       "showtimes": [
         {
           "c": "revue",
-          "dt": "2026-12-21",
-          "tm": "21:30",
-          "url": "https://revuecinema.ca/films/i-play-rocky/"
-        },
-        {
-          "c": "revue",
           "dt": "2026-12-22",
           "tm": "21:30",
           "url": "https://revuecinema.ca/films/i-play-rocky/"
@@ -1832,62 +1619,6 @@
       ]
     },
     {
-      "title": "Christmas Classics: A CHRISTMAS STORY (1983) – New 4K Restoration!",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2024/09/a_christmas_story_tmdb-f3vitmlsmp3ai65avxt54rcf5sw.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-19",
-          "tm": "18:45",
-          "url": "https://revuecinema.ca/films/christmas-classics-a-christmas-story-1983/"
-        }
-      ]
-    },
-    {
-      "title": "All I Want For Christmas Is You: LOVE ACTUALLY (2003)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2024/11/love_actually_tmdb-1oddwlpyonivl0l67grdafdljgf-768x1152.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-19",
-          "tm": "15:00",
-          "url": "https://revuecinema.ca/films/love-actually/"
-        }
-      ]
-    },
-    {
-      "title": "The Midnight Revue: CHRISTINE (1983)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/08/christine_tmdb-mmtujke2ttiot6jb9hkvermssu8-768x1152.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-19",
-          "tm": "23:59",
-          "url": "https://revuecinema.ca/films/the-midnight-revue-christine-1983/"
-        }
-      ]
-    },
-    {
-      "title": "Black Belt Cinema: ABOVE THE LAW (1988) – Presented on 35mm!",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/above_the_law_tmdb-ps6j4cirv1lwsik5nxyvpqwntst-768x1152.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-19",
-          "tm": "21:30",
-          "url": "https://revuecinema.ca/films/black-belt-cinema-above-the-law-1988-presented-on-35mm/"
-        }
-      ]
-    },
-    {
       "title": "Tokyo Godfathers (2003)",
       "description": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
       "poster": "https://image.tmdb.org/t/p/w500/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
@@ -1903,81 +1634,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "13:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "16:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "19:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "21:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "13:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "16:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "19:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "21:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "13:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "16:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "19:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "21:50"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-22",
           "tm": "01:00"
         },
@@ -2040,6 +1696,126 @@
           "c": "carlton",
           "dt": "2026-12-24",
           "tm": "16:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "16:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "19:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "12:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "16:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "19:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "12:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "16:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "19:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "12:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "16:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "19:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "12:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "16:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "19:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "21:45"
         }
       ]
     },
@@ -2057,81 +1833,6 @@
         "Fantasy"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "12:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "15:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "21:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "12:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "15:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "21:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "12:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "15:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "21:35"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-22",
@@ -2215,81 +1916,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "12:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "15:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "18:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "21:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "12:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "15:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "18:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "21:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "12:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "15:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "18:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "21:45"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-22",
           "tm": "01:00"
         },
@@ -2352,62 +1978,6 @@
           "c": "carlton",
           "dt": "2026-12-24",
           "tm": "15:45"
-        }
-      ]
-    },
-    {
-      "title": "CLOSED FOR PRIVATE RENTAL",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2024/07/close-sign-picture.png",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-20",
-          "tm": "18:00",
-          "url": "https://revuecinema.ca/films/closed-for-private-rental/"
-        }
-      ]
-    },
-    {
-      "title": "All I Want For Christmas Is You: HAPPIEST SEASON (2020)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/happiest_season_tmdb-vzec9kkose93tygyfoktedkeoq-768x1152.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-20",
-          "tm": "15:00",
-          "url": "https://revuecinema.ca/films/all-i-want-for-christmas-is-you-happiest-season-2020/"
-        }
-      ]
-    },
-    {
-      "title": "Free Community Holiday Fundraiser Screening: THE POLAR EXPRESS (2004)",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/09/the_polar_express_tmdb-eooczh0mqegr2tauzo4swg416pf.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-20",
-          "tm": "12:00",
-          "url": "https://revuecinema.ca/films/free-community-holiday-fundraiser-screening-the-polar-express-2004/"
-        }
-      ]
-    },
-    {
-      "title": "All I Want For Christmas Is You: THE PREACHER’S WIFE (1996) – Presented on 35mm!",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/the-preachers-wife-5f95c778462df-768x1095.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-21",
-          "tm": "18:30",
-          "url": "https://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-preachers-wife-1996-presented-on-35mm/"
         }
       ]
     },
@@ -2838,81 +2408,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "12:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "15:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "18:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "12:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "15:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "18:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "12:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "15:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "18:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-22",
           "tm": "02:00"
         },
@@ -2992,81 +2487,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "12:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "15:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "18:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-19",
-          "tm": "21:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "12:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "15:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "18:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-20",
-          "tm": "21:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "12:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "15:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "18:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-21",
-          "tm": "21:30"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-22",
@@ -3216,29 +2636,6 @@
           "dt": "2026-12-26",
           "tm": "12:00",
           "url": "https://revuecinema.ca/films/closed-for-the-holiday/"
-        }
-      ]
-    },
-    {
-      "title": "Elf",
-      "description": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit.",
-      "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "director": "Jon Favreau",
-      "year": "2003",
-      "runtime": "97 min",
-      "rating": "PG",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "showtimes": [
-        {
-          "c": "paradise",
-          "dt": "2026-12-19",
-          "tm": "13:30",
-          "id": "756586",
-          "url": "https://paradiseonbloor.com/purchase/756586/"
         }
       ]
     },
@@ -3582,69 +2979,6 @@
       ]
     },
     {
-      "title": "Rex: A Dinosaur's Story",
-      "description": "",
-      "poster": "https://image.tmdb.org/t/p/w500/nPEbOQL0E18ex6x2De6VQS1noCj.jpg",
-      "year": "1993",
-      "genres": [
-        "Family",
-        "Adventure"
-      ],
-      "showtimes": [
-        {
-          "c": "paradise",
-          "dt": "2026-12-20",
-          "tm": "12:00",
-          "id": "756591",
-          "url": "https://paradiseonbloor.com/purchase/756591/"
-        },
-        {
-          "c": "paradise",
-          "dt": "2026-12-20",
-          "tm": "14:30",
-          "id": "743413",
-          "url": "https://paradiseonbloor.com/purchase/743413/"
-        },
-        {
-          "c": "paradise",
-          "dt": "2026-12-20",
-          "tm": "18:00",
-          "id": "770322",
-          "url": "https://paradiseonbloor.com/purchase/770322/"
-        }
-      ]
-    },
-    {
-      "title": "Paper Tiger",
-      "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
-      "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "director": "James Gray",
-      "year": "2026",
-      "runtime": "115 min",
-      "rating": "R",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "showtimes": [
-        {
-          "c": "paradise",
-          "dt": "2026-12-21",
-          "tm": "18:00",
-          "id": "756608",
-          "url": "https://paradiseonbloor.com/purchase/756608/"
-        },
-        {
-          "c": "paradise",
-          "dt": "2026-12-21",
-          "tm": "20:30",
-          "id": "752891",
-          "url": "https://paradiseonbloor.com/purchase/752891/"
-        }
-      ]
-    },
-    {
       "title": "Fleetwood Mac: The Chain - Apple Original Film Free Screening",
       "description": "",
       "poster": null,
@@ -3761,6 +3095,81 @@
           "c": "carlton",
           "dt": "2026-12-26",
           "tm": "21:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "12:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "15:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "18:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "21:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "12:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "15:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "18:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "21:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "12:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "15:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "18:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "21:35"
         }
       ]
     },
@@ -3821,6 +3230,81 @@
         {
           "c": "carlton",
           "dt": "2026-12-26",
+          "tm": "21:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "12:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "15:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "18:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "21:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "12:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "15:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "18:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "21:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "12:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "15:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "18:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
           "tm": "21:50"
         }
       ]
@@ -3883,6 +3367,81 @@
           "c": "carlton",
           "dt": "2026-12-26",
           "tm": "21:15"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "12:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "15:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "21:15"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "12:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "15:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "21:15"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "12:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "15:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "21:15"
         }
       ]
     },
@@ -3912,43 +3471,6 @@
       ]
     },
     {
-      "title": "Flow",
-      "description": "",
-      "poster": "https://image.tmdb.org/t/p/w500/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
-      "year": "2024",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "showtimes": [
-        {
-          "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "13:30"
-        }
-      ]
-    },
-    {
-      "title": "Vacanze D'Inverno",
-      "description": "Alberto Moretti arrives in Cortina D'Ampezzo ,with daughter Marcella,who has just won a TV contest ,the prize of which is a free stay in a luxury hotel.",
-      "poster": "https://image.tmdb.org/t/p/w500/6BMKbgWB6xXJtGODlotvBDKm1tl.jpg",
-      "director": "Camillo Mastrocinque",
-      "year": "1959",
-      "runtime": "100 min",
-      "genres": [
-        "Comedy"
-      ],
-      "showtimes": [
-        {
-          "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "13:15"
-        }
-      ]
-    },
-    {
       "title": "8 1/2",
       "description": "Life is hard for an 8½-year-old director.",
       "poster": "https://image.tmdb.org/t/p/w500/s7ZFiyO0AaKH6KkF18oRO8Ma9rx.jpg",
@@ -3963,16 +3485,6 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-20",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-20",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-12-22",
           "tm": "15:00"
         },
@@ -3989,6 +3501,16 @@
         {
           "c": "kingsway",
           "dt": "2026-12-25",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
           "tm": "20:45"
         }
       ]
@@ -4005,36 +3527,6 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-20",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-20",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-21",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-21",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-12-22",
           "tm": "16:35"
         },
@@ -4071,6 +3563,36 @@
         {
           "c": "kingsway",
           "dt": "2026-12-25",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "16:35"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "16:35"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "16:35"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
           "tm": "20:45"
         }
       ]
@@ -4087,26 +3609,6 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-19",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-21",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-21",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-12-23",
           "tm": "15:00"
         },
@@ -4114,6 +3616,439 @@
           "c": "kingsway",
           "dt": "2026-12-23",
           "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "SOLD OUT &#8211; The Muppet Christmas Carol",
+      "description": "Get in the holiday spirit with this classic tale of Ebenezer Scrooge as told by everyone&#8217;s favourite gang of Muppets! Join Kermit the Frog, Miss Piggy, and all of their hilarious friends in this merry, magical version of Charles Dickens&#8217;s &#8220;A Christmas Carol.&#8221; Academy Award winner Michael Caine gives a performance that&#8217;s anything but &#8220;bah, ...",
+      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/12/the_muppet_christmas_carol_tmdb-ssrv29qsvvjuembhho0qx7pfyak_thumb.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "fox",
+          "dt": "2026-12-22",
+          "url": "https://www.foxtheatre.ca/movies/sold-out-the-muppet-christmas-carol/"
+        }
+      ]
+    },
+    {
+      "title": "100th Anniversary: Metropolis",
+      "description": "100th ANNIVERSARY SCREENINGS! Metropolis takes place in 2026, when the populace is divided between workers who must live in the dark underground and the rich who enjoy a futuristic city of splendor. The tense balance of these two societies is realized through images that are among the most famous of the 20th century, many of ...",
+      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/12/metropolis_tmdb-kr9wxrn23zluwjielahas1mtnyj_thumb.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "fox",
+          "dt": "2027-01-24",
+          "url": "https://www.foxtheatre.ca/movies/100th-anniversary-metropolis/"
+        },
+        {
+          "c": "fox",
+          "dt": "2027-01-27",
+          "url": "https://www.foxtheatre.ca/movies/100th-anniversary-metropolis/"
+        }
+      ]
+    },
+    {
+      "title": "Toon Holiday: KIKI’S DELIVERY SERVICE (1989)",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/kikis-delivery-service-510353d0e522c-768x431.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-28",
+          "tm": "12:00",
+          "url": "https://revuecinema.ca/films/toon-holiday-kikis-delivery-service-1989/"
+        },
+        {
+          "c": "revue",
+          "dt": "2026-12-30",
+          "tm": "15:30",
+          "url": "https://revuecinema.ca/films/toon-holiday-kikis-delivery-service-1989/"
+        }
+      ]
+    },
+    {
+      "title": "Toon Holiday After Dark: FELIDAE (1994) – New 4K Restoration!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/felidae_tmdb-bi9fgbmtqhthrtnazxnfjdzoxti-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-29",
+          "tm": "21:30",
+          "url": "https://revuecinema.ca/films/toon-holiday-after-dark-felidae-1994-new-4k-restoration/"
+        }
+      ]
+    },
+    {
+      "title": "Toon Holiday: HOWL’S MOVING CASTLE (2004)",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/images_(25).jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-29",
+          "tm": "12:00",
+          "url": "https://revuecinema.ca/films/toon-holiday-howls-moving-castle-2004/"
+        }
+      ]
+    },
+    {
+      "title": "Toon Holiday After Dark: JIM QUEEN (2026)",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/jim_queen_tmdb-qm0lad9haqfc6djxpe9g5dceevb-768x1021.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-30",
+          "tm": "21:30",
+          "url": "https://revuecinema.ca/films/toon-holiday-after-dark-jim-queen-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Hold Up: ICE PRINCESS (2005)",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2026/10/ice_princess_tmdb-ptoo4or8kyb4k3bryyuvapjcfye-768x1152.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-30",
+          "tm": "18:45",
+          "url": "https://revuecinema.ca/films/hold-up-ice-princess-2005/"
+        }
+      ]
+    },
+    {
+      "title": "The Perfect Date: WHEN HARRY MET SALLY (1989) – New 4K Restoration!",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2024/09/when_harry_met_sally..._tmdb-3wkbkeowup1zpkw1kkbqmwbt0p9.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-31",
+          "tm": "16:00",
+          "url": "https://revuecinema.ca/films/the-perfect-date-when-harry-met-sally/"
+        }
+      ]
+    },
+    {
+      "title": "The Perfect Date: 200 CIGARETTES (1999)",
+      "description": "",
+      "poster": "https://revuecinema.ca/wp-content/uploads/2024/09/200_cigarettes_tmdb-5lyyqnmsmis8ogcrlw5oyldr9bw.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "revue",
+          "dt": "2026-12-31",
+          "tm": "18:45",
+          "url": "https://revuecinema.ca/films/the-perfect-date-200-cigarettes-25th-anniversary-screening/"
+        }
+      ]
+    },
+    {
+      "title": "It's a Wonderful Life",
+      "description": "",
+      "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/350/2026/11/26162753/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "year": "1946",
+      "genres": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "c": "paradise",
+          "dt": "2026-12-22",
+          "tm": "18:30",
+          "id": "743415",
+          "url": "https://paradiseonbloor.com/purchase/743415/",
+          "soldOut": true
+        }
+      ]
+    },
+    {
+      "title": "The Basement Revue",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "paradise",
+          "dt": "2026-12-23",
+          "tm": "21:00",
+          "id": "697592",
+          "url": "https://paradiseonbloor.com/purchase/697592/"
+        }
+      ]
+    },
+    {
+      "title": "All of a Sudden",
+      "description": "Two scholars exchange letters about chance and risk. As the philosopher falls ill, their academic correspondence evolves into intimate discussions about mortality and a deeper connection forms between them.",
+      "poster": "https://image.tmdb.org/t/p/w500/7gap2MLgtb7XvfMkwlV1VHPARIs.jpg",
+      "director": "Ryûsuke Hamaguchi",
+      "year": "2026",
+      "runtime": "196 min",
+      "genres": [
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "03:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "15:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "18:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "03:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "12:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "15:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "18:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "03:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "12:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "15:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "18:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "03:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "12:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "15:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "18:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "03:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "12:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "15:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "18:35"
+        }
+      ]
+    },
+    {
+      "title": "Jumanji: Open World",
+      "description": "The fourth and final installment in the Jumanji franchise, it is the direct sequel to Jumanji: The Next Level, the third film in the main series.",
+      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "director": "Jake Kasdan",
+      "year": "2026",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "16:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-25",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "13:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "16:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-26",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "13:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "16:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-27",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "13:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "16:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-28",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "13:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "16:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2026-12-29",
+          "tm": "21:45"
         }
       ]
     }

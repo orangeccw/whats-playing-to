@@ -8515,5 +8515,88 @@
     "omdbGenres": [
       "Documentary"
     ]
+  },
+  "sold out &#8211; the muppet christmas carol|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:50.681Z",
+    "_omdbTried": true
+  },
+  "100th anniversary: metropolis|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:51.753Z",
+    "_omdbTried": true
+  },
+  "toon holiday: kiki’s delivery service (1989)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:52.823Z",
+    "_omdbTried": true
+  },
+  "toon holiday after dark: felidae (1994) – new 4k restoration!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:53.886Z",
+    "_omdbTried": true
+  },
+  "toon holiday: howl’s moving castle (2004)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:54.948Z",
+    "_omdbTried": true
+  },
+  "toon holiday after dark: jim queen (2026)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:56.037Z",
+    "_omdbTried": true
+  },
+  "hold up: ice princess (2005)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:57.119Z",
+    "_omdbTried": true
+  },
+  "the perfect date: when harry met sally (1989) – new 4k restoration!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:58.234Z",
+    "_omdbTried": true
+  },
+  "the perfect date: 200 cigarettes (1999)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-22T17:21:59.313Z",
+    "_omdbTried": true
+  },
+  "it's a wonderful life|1946": {
+    "_tried": true,
+    "year": "1946",
+    "genres": [
+      "Drama",
+      "Family",
+      "Fantasy"
+    ],
+    "_cachedAt": "2026-12-22T17:22:00.383Z",
+    "_omdbTried": true
+  },
+  "all of a sudden|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/7gap2MLgtb7XvfMkwlV1VHPARIs.jpg",
+    "year": "2026",
+    "genres": [
+      "Drama"
+    ],
+    "_cachedAt": "2026-12-22T17:22:01.456Z",
+    "_omdbTried": true,
+    "omdbDirector": "Ryûsuke Hamaguchi",
+    "omdbRuntime": "196 min",
+    "omdbDescription": "Two scholars exchange letters about chance and risk. As the philosopher falls ill, their academic correspondence evolves into intimate discussions about mortality and a deeper connection forms between them."
+  },
+  "jumanji: open world|2026": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+    "year": "2026",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "_cachedAt": "2026-12-22T17:22:02.523Z",
+    "_omdbTried": true,
+    "omdbDirector": "Jake Kasdan",
+    "omdbDescription": "The fourth and final installment in the Jumanji franchise, it is the direct sequel to Jumanji: The Next Level, the third film in the main series."
   }
 }
