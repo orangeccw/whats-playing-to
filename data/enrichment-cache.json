@@ -5287,7 +5287,7 @@
       "Drama",
       "War"
     ],
-    "_cachedAt": "2026-10-31T15:35:17.298Z",
+    "_cachedAt": "2026-12-24T16:59:13.866Z",
     "_omdbTried": true,
     "omdbDirector": "Javier Ambrossi",
     "omdbRuntime": "155 min",
@@ -8598,5 +8598,10 @@
     "_omdbTried": true,
     "omdbDirector": "Jake Kasdan",
     "omdbDescription": "The fourth and final installment in the Jumanji franchise, it is the direct sequel to Jumanji: The Next Level, the third film in the main series."
+  },
+  "toon holiday: wildwood (2026)|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-24T16:59:12.814Z",
+    "_omdbTried": true
   }
 }
