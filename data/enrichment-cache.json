@@ -4195,12 +4195,13 @@
   },
   "american doctor|2026": {
     "_tried": true,
-    "poster": "https://image.tmdb.org/t/p/w500/sOSrlaXvItVdwU1P5Qpttcl12sd.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/utB53TTi7IiVTMADKchYpu3Kn3m.jpg",
     "year": "2026",
     "genres": [
-      "Documentary"
+      "Documentary",
+      "War"
     ],
-    "_cachedAt": "2026-10-10T15:40:30.844Z",
+    "_cachedAt": "2026-12-26T15:59:34.619Z",
     "_omdbTried": true,
     "omdbDirector": "Poh Si Teng",
     "omdbRuntime": "91 min",
@@ -4216,7 +4217,7 @@
       "Family",
       "Fantasy"
     ],
-    "_cachedAt": "2026-12-19T15:20:03.031Z",
+    "_cachedAt": "2026-12-26T15:59:32.510Z",
     "_omdbTried": true
   },
   "clearcut (restoration)|1991": {
@@ -8602,6 +8603,132 @@
   "toon holiday: wildwood (2026)|": {
     "_tried": true,
     "_cachedAt": "2026-12-24T16:59:12.814Z",
+    "_omdbTried": true
+  },
+  "sold out &#8211; the sound of music sing-along!|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-26T15:59:27.247Z",
+    "_omdbTried": true
+  },
+  "a league of their own|1992": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/f9BtX6wYOwJUyfUr4vyeT3COz6m.jpg",
+    "year": "1992",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "_cachedAt": "2026-12-26T15:59:28.303Z",
+    "_omdbTried": true,
+    "omdbDirector": "Penny Marshall",
+    "omdbRuntime": "128 min",
+    "omdbRating": "PG",
+    "omdbDescription": "During World War II, sisters Dottie and Kit join the first female professional baseball league and struggle to help it succeed amid their own growing rivalry."
+  },
+  "the butterfly effect (2004)|2004": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/ea5iv7TWMh18fOKoRGgmtcg85Gx.jpg",
+    "year": "2004",
+    "genres": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "_cachedAt": "2026-12-26T15:59:29.355Z",
+    "_omdbTried": true,
+    "omdbDirector": "Eric Bress",
+    "omdbRuntime": "113 min",
+    "omdbRating": "R",
+    "omdbDescription": "A boy suffers blackouts during traumatic events, but in college he finds a way to travel back in time to those moments and alter the course of his life."
+  },
+  "when harry met sally... (1989)|1989": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+    "year": "1989",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Drama"
+    ],
+    "_cachedAt": "2026-12-26T15:59:30.406Z",
+    "_omdbTried": true,
+    "omdbDirector": "Rob Reiner",
+    "omdbRuntime": "95 min",
+    "omdbRating": "R",
+    "omdbDescription": "Harry and Sally have known each other for years, and are very good friends, but they fear sex would ruin the friendship."
+  },
+  "se7en (1995)|1995": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+    "year": "1995",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "_cachedAt": "2026-12-26T15:59:31.458Z",
+    "_omdbTried": true
+  },
+  "the great rupert|1950": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/aJGIPdcB8JddD3gpCTEIN9j6K1O.jpg",
+    "year": "1950",
+    "genres": [
+      "Family",
+      "Comedy"
+    ],
+    "_cachedAt": "2026-12-26T15:59:33.563Z",
+    "_omdbTried": true,
+    "omdbDirector": "Irving Pichel",
+    "omdbRuntime": "87 min",
+    "omdbRating": "Approved",
+    "omdbDescription": "A little squirrel with lots of charm accidentally helps two poor, down-but-NOT-out families overcome their obstacles."
+  },
+  "scrooge 1935|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-26T15:59:35.689Z",
+    "_omdbTried": true
+  },
+  "meet john doe|1941": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/dnBZbFE2OGlTGNGBVTn6t83tJtd.jpg",
+    "year": "1941",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ],
+    "_cachedAt": "2026-12-26T15:59:36.741Z",
+    "_omdbTried": true,
+    "omdbDirector": "Frank Capra",
+    "omdbRuntime": "122 min",
+    "omdbRating": "Approved",
+    "omdbDescription": "A penniless drifter is recruited by an ambitious columnist to impersonate a non-existent person who said he'd be committing suicide as a protest, and a social movement begins."
+  },
+  "road to bali|1952": {
+    "_tried": true,
+    "poster": "https://image.tmdb.org/t/p/w500/qOaOWAk0vtjr4enTUx04cw0zmlV.jpg",
+    "year": "1952",
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Music",
+      "Romance"
+    ],
+    "_cachedAt": "2026-12-26T15:59:37.800Z",
+    "_omdbTried": true,
+    "omdbDirector": "Hal Walker",
+    "omdbRuntime": "91 min",
+    "omdbRating": "Approved",
+    "omdbDescription": "Two unemployed show-biz pals accept treasure-diving work in Bali for a local princess and they find treasure, love and trouble."
+  },
+  "il surpasso|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-26T15:59:38.850Z",
+    "_omdbTried": true
+  },
+  "the executioner el vergudo|": {
+    "_tried": true,
+    "_cachedAt": "2026-12-26T15:59:39.900Z",
     "_omdbTried": true
   }
 }

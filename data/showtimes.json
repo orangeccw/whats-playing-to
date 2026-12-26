@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "cinemas": {
     "fox": {
       "name": "Fox Theatre",
@@ -206,21 +206,6 @@
       ],
       "showtimes": [
         {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "12:35"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "15:35"
-        },
-        {
           "c": "fox",
           "dt": "2026-12-28",
           "url": "https://www.foxtheatre.ca/movies/wildwood/"
@@ -242,41 +227,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "13:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "16:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "16:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "18:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "21:30"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-26",
           "tm": "01:00"
         },
@@ -419,6 +369,56 @@
           "c": "carlton",
           "dt": "2026-12-31",
           "tm": "18:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "12:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "16:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "19:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "21:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "12:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "16:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "19:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "21:40"
         }
       ]
     },
@@ -613,26 +613,6 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-24",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-24",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-25",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-25",
-          "tm": "19:00"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-12-26",
           "tm": "15:00"
         },
@@ -679,6 +659,26 @@
         {
           "c": "kingsway",
           "dt": "2026-12-30",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-31",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-31",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2027-01-01",
+          "tm": "15:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2027-01-01",
           "tm": "19:00"
         },
         {
@@ -710,24 +710,6 @@
           "tm": "06:45",
           "id": "644522",
           "url": "https://boxoffice.hotdocs.ca/websales/pages/info.aspx?evtinfo=644522~cf285ddd-dacb-4f18-89b8-1252c6dcffa6&epguid=a2104450-7e47-4369-a17d-c247570c3939&"
-        }
-      ]
-    },
-    {
-      "title": "Closed For The Holidays",
-      "description": "Wishing you Happy Holidays from everyone at the Fox Theatre! We eagerly anticipate welcoming you back to the cinema soon!",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2025/12/Open-House_Poster_BT-1080-x-1350-px-1.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-12-24",
-          "url": "https://www.foxtheatre.ca/movies/closed-for-the-holidays/"
-        },
-        {
-          "c": "fox",
-          "dt": "2026-12-25",
-          "url": "https://www.foxtheatre.ca/movies/closed-for-the-holidays/"
         }
       ]
     },
@@ -780,38 +762,8 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-24",
-          "tm": "18:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-25",
-          "tm": "18:30"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-12-26",
-          "tm": "18:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-27",
-          "tm": "18:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-28",
-          "tm": "18:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-29",
-          "tm": "18:30"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-30",
-          "tm": "18:30"
+          "tm": "20:45"
         }
       ]
     },
@@ -941,19 +893,6 @@
       ]
     },
     {
-      "title": "The Sound of Music Sing-Along!",
-      "description": "Julie Andrews lights up the screen as Maria, a spirited young woman who becomes governess to the seven unruly children of Captain von Trapp (Christopher Plummer). Her warmth, charm and songs soon win the hearts of the children—and their father. Follow the on-screen lyrics to unforgettable treasures like “Edelweiss,” “My Favorite Things,” “Climb Ev’ry Mountain” ...",
-      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/12/the_sound_of_music_tmdb-5qqtu2igtiq2uvygp0beqaz2rkx_thumb.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "fox",
-          "dt": "2026-12-29",
-          "url": "https://www.foxtheatre.ca/movies/the-sound-of-music-sing-along/"
-        }
-      ]
-    },
-    {
       "title": "New Year&#8217;s Eve at the Fox! The Poseidon Adventure",
       "description": "End 2026 with a splash! Join us for a rare screening of Irwin Allen&#8217;s nautical disaster classic that launched the &#8217;70s disaster movie trend! The SS Poseidon is on her final voyage from New York City to Athens, where she&#8217;s destined to be scrapped. As passengers gather in the dining room to celebrate New Year&#8217;s ...",
       "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/12/screenshot_2026-12-10_144538_thumb.png",
@@ -1013,56 +952,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "12:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "13:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "15:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "15:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "17:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "20:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "21:40"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-26",
           "tm": "02:00"
         },
@@ -1285,6 +1174,56 @@
           "c": "carlton",
           "dt": "2026-12-31",
           "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "12:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "15:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "21:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "12:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "15:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "21:20"
         }
       ]
     },
@@ -1374,41 +1313,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "13:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "16:05"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "16:20"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "19:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "21:45"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-26",
           "tm": "01:00"
         },
@@ -1546,68 +1450,6 @@
           "c": "carlton",
           "dt": "2026-12-31",
           "tm": "19:10"
-        }
-      ]
-    },
-    {
-      "title": "It's a Wonderful Life: 80th Anniversary (1946)",
-      "description": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BMDM4OWFhYjEtNTE5Yy00NjcyLTg5N2UtZDQwNDZlYjlmNDU5XkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
-      "director": "Frank Capra",
-      "year": "1947",
-      "runtime": "130 min",
-      "rating": "PG",
-      "genres": [
-        "Drama",
-        "Family",
-        "Fantasy"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "12:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "15:40"
-        }
-      ]
-    },
-    {
-      "title": "Gremlins (1984)",
-      "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
-      "poster": "https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
-      "director": "Joe Dante",
-      "year": "1984",
-      "runtime": "106 min",
-      "rating": "PG",
-      "genres": [
-        "Fantasy",
-        "Horror",
-        "Comedy"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "12:45"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "15:45"
         }
       ]
     },
@@ -1984,65 +1826,6 @@
       ]
     },
     {
-      "title": "I Play Rocky",
-      "description": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
-      "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "director": "Peter Farrelly",
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "12:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "15:50"
-        }
-      ]
-    },
-    {
-      "title": "Fargo (1996)",
-      "description": "A car salesman's inept crime falls apart due to his and his henchmen's bungling and the persistent police work of a dogged detective.",
-      "poster": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
-      "director": "Joel Coen",
-      "year": "1996",
-      "runtime": "98 min",
-      "rating": "R",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "12:55"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-24",
-          "tm": "15:55"
-        }
-      ]
-    },
-    {
       "title": "Suspiria",
       "description": "Considered a pinnacle of the giallo subgenre, Dario Argento’s masterwork ranks as one of the greatest horror movies of all time, and with darn good reason. Skillfully employing dream logic (the script was co-written by then wife Daria Nicolodi) and gloriously garish lighting techniques, the film is a true modern fairy tale that tells the ...",
       "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/12/suspiria_tmdb-5ya8jtbnztrcfux9owpnbjcivxy_thumb.jpg",
@@ -2090,40 +1873,6 @@
           "c": "fox",
           "dt": "2027-01-13",
           "url": "https://www.foxtheatre.ca/movies/green-room/"
-        }
-      ]
-    },
-    {
-      "title": "The Perfect Date: IT’S A WONDERFUL LIFE – 80th Anniversary Screening!",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2024/09/1120720-768x431.jpg",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-24",
-          "tm": "16:00",
-          "url": "https://revuecinema.ca/films/the-perfect-date-its-a-wonderful-life-4k-restoration/"
-        }
-      ]
-    },
-    {
-      "title": "CLOSED FOR THE HOLIDAY",
-      "description": "",
-      "poster": "https://revuecinema.ca/wp-content/uploads/2025/09/close-sign-picture.png",
-      "genres": [],
-      "showtimes": [
-        {
-          "c": "revue",
-          "dt": "2026-12-25",
-          "tm": "12:00",
-          "url": "https://revuecinema.ca/films/closed-for-the-holiday/"
-        },
-        {
-          "c": "revue",
-          "dt": "2026-12-26",
-          "tm": "12:00",
-          "url": "https://revuecinema.ca/films/closed-for-the-holiday/"
         }
       ]
     },
@@ -2541,26 +2290,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "15:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "18:40"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "21:35"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-26",
           "tm": "02:00"
         },
@@ -2703,6 +2432,56 @@
           "c": "carlton",
           "dt": "2026-12-31",
           "tm": "18:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "12:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "15:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "18:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "21:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "12:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "15:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "18:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "21:35"
         }
       ]
     },
@@ -2720,26 +2499,6 @@
         "Fantasy"
       ],
       "showtimes": [
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "01:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "15:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "18:50"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "21:50"
-        },
         {
           "c": "carlton",
           "dt": "2026-12-26",
@@ -2903,26 +2662,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "15:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "18:30"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "21:15"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-26",
           "tm": "02:00"
         },
@@ -3065,6 +2804,46 @@
           "c": "carlton",
           "dt": "2026-12-31",
           "tm": "18:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "12:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "15:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "19:15"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "12:30"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "15:55"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "19:15"
         }
       ]
     },
@@ -3108,114 +2887,12 @@
       "showtimes": [
         {
           "c": "kingsway",
-          "dt": "2026-12-25",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-25",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-27",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-27",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-29",
-          "tm": "15:00"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-29",
-          "tm": "20:45"
-        }
-      ]
-    },
-    {
-      "title": "Kiss End of the Road Documentary",
-      "description": "",
-      "poster": "https://image.tmdb.org/t/p/w500/nCktjSwi5v4nD5qdfUSz75EonQX.jpg",
-      "year": "2026",
-      "genres": [
-        "Music",
-        "Documentary"
-      ],
-      "showtimes": [
-        {
-          "c": "kingsway",
-          "dt": "2026-12-24",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-24",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-25",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-25",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-26",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
           "dt": "2026-12-26",
           "tm": "20:45"
         },
         {
           "c": "kingsway",
           "dt": "2026-12-27",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-27",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-28",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-28",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-29",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-29",
-          "tm": "20:45"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-30",
-          "tm": "16:35"
-        },
-        {
-          "c": "kingsway",
-          "dt": "2026-12-30",
           "tm": "20:45"
         }
       ]
@@ -3355,21 +3032,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "03:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "15:10"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "18:35"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-26",
           "tm": "03:00"
         },
@@ -3487,6 +3149,46 @@
           "c": "carlton",
           "dt": "2026-12-31",
           "tm": "17:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "03:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "12:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "15:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "18:35"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "03:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "12:20"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "15:10"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "18:35"
         }
       ]
     },
@@ -3504,26 +3206,6 @@
       "showtimes": [
         {
           "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "02:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "16:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "19:00"
-        },
-        {
-          "c": "carlton",
-          "dt": "2026-12-25",
-          "tm": "21:45"
-        },
-        {
-          "c": "carlton",
           "dt": "2026-12-26",
           "tm": "02:00"
         },
@@ -3666,6 +3348,56 @@
           "c": "carlton",
           "dt": "2026-12-31",
           "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "13:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "16:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "13:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "16:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "19:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "21:45"
         }
       ]
     },
@@ -3716,6 +3448,566 @@
           "tm": "20:30",
           "id": "732934",
           "url": "https://paradiseonbloor.com/purchase/732934/"
+        }
+      ]
+    },
+    {
+      "title": "SOLD OUT &#8211; The Sound of Music Sing-Along!",
+      "description": "Julie Andrews lights up the screen as Maria, a spirited young woman who becomes governess to the seven unruly children of Captain von Trapp (Christopher Plummer). Her warmth, charm and songs soon win the hearts of the children—and their father. Follow the on-screen lyrics to unforgettable treasures like “Edelweiss,” “My Favorite Things,” “Climb Ev’ry Mountain” ...",
+      "poster": "https://www.foxtheatre.ca/wp-content/uploads/2026/12/the_sound_of_music_tmdb-5qqtu2igtiq2uvygp0beqaz2rkx_thumb.jpg",
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "fox",
+          "dt": "2026-12-29",
+          "url": "https://www.foxtheatre.ca/movies/sold-out-the-sound-of-music-sing-along/"
+        }
+      ]
+    },
+    {
+      "title": "A League of Their Own",
+      "description": "During World War II, sisters Dottie and Kit join the first female professional baseball league and struggle to help it succeed amid their own growing rivalry.",
+      "poster": "https://image.tmdb.org/t/p/w500/f9BtX6wYOwJUyfUr4vyeT3COz6m.jpg",
+      "director": "Penny Marshall",
+      "year": "1992",
+      "runtime": "128 min",
+      "rating": "PG",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "c": "paradise",
+          "dt": "2026-12-28",
+          "tm": "18:00",
+          "id": "774354"
+        },
+        {
+          "c": "paradise",
+          "dt": "2026-12-28",
+          "tm": "21:00",
+          "id": "690559",
+          "url": "https://paradiseonbloor.com/purchase/690559/"
+        }
+      ]
+    },
+    {
+      "title": "The Butterfly Effect (2004)",
+      "description": "A boy suffers blackouts during traumatic events, but in college he finds a way to travel back in time to those moments and alter the course of his life.",
+      "poster": "https://image.tmdb.org/t/p/w500/ea5iv7TWMh18fOKoRGgmtcg85Gx.jpg",
+      "director": "Eric Bress",
+      "year": "2004",
+      "runtime": "113 min",
+      "rating": "R",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "13:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "16:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "19:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "21:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "13:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "16:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "19:05"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "21:50"
+        }
+      ]
+    },
+    {
+      "title": "When Harry Met Sally... (1989)",
+      "description": "Harry and Sally have known each other for years, and are very good friends, but they fear sex would ruin the friendship.",
+      "poster": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+      "director": "Rob Reiner",
+      "year": "1989",
+      "runtime": "95 min",
+      "rating": "R",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "12:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "15:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "18:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "21:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "01:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "12:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "15:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "18:45"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "21:45"
+        }
+      ]
+    },
+    {
+      "title": "Se7en (1995)",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+      "year": "1995",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "showtimes": [
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "12:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "15:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "18:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-01",
+          "tm": "21:40"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "02:00"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "12:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "15:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "18:50"
+        },
+        {
+          "c": "carlton",
+          "dt": "2027-01-02",
+          "tm": "21:40"
+        }
+      ]
+    },
+    {
+      "title": "Flow",
+      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/z2sG41PxfL1hnL1mHbxzSREUtOf.jpg",
+      "year": "2024",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-29",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-29",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-30",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-30",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-31",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-31",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2027-01-01",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2027-01-01",
+          "tm": "19:00"
+        }
+      ]
+    },
+    {
+      "title": "The Great Rupert",
+      "description": "A little squirrel with lots of charm accidentally helps two poor, down-but-NOT-out families overcome their obstacles.",
+      "poster": "https://image.tmdb.org/t/p/w500/aJGIPdcB8JddD3gpCTEIN9j6K1O.jpg",
+      "director": "Irving Pichel",
+      "year": "1950",
+      "runtime": "87 min",
+      "rating": "Approved",
+      "genres": [
+        "Family",
+        "Comedy"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-29",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-30",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-31",
+          "tm": "13:30"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2027-01-01",
+          "tm": "13:30"
+        }
+      ]
+    },
+    {
+      "title": "American Doctor",
+      "description": "When three American doctors-Palestinian, Jewish, and Zoroastrian-enter Gaza to save lives, they find themselves caught between medicine and politics, risking everything to expose the truth.",
+      "poster": "https://image.tmdb.org/t/p/w500/utB53TTi7IiVTMADKchYpu3Kn3m.jpg",
+      "director": "Poh Si Teng",
+      "year": "2026",
+      "runtime": "91 min",
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "15:15"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "15:15"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "15:15"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-29",
+          "tm": "15:15"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-29",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-30",
+          "tm": "15:15"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-30",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-31",
+          "tm": "15:15"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-31",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2027-01-01",
+          "tm": "15:15"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2027-01-01",
+          "tm": "19:00"
+        }
+      ]
+    },
+    {
+      "title": "SCROOGE 1935",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "16:35"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-26",
+          "tm": "19:00"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "16:35"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "19:00"
+        }
+      ]
+    },
+    {
+      "title": "Meet John Doe",
+      "description": "A penniless drifter is recruited by an ambitious columnist to impersonate a non-existent person who said he'd be committing suicide as a protest, and a social movement begins.",
+      "poster": "https://image.tmdb.org/t/p/w500/dnBZbFE2OGlTGNGBVTn6t83tJtd.jpg",
+      "director": "Frank Capra",
+      "year": "1941",
+      "runtime": "122 min",
+      "rating": "Approved",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-27",
+          "tm": "16:35"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "16:35"
+        }
+      ]
+    },
+    {
+      "title": "Road to Bali",
+      "description": "Two unemployed show-biz pals accept treasure-diving work in Bali for a local princess and they find treasure, love and trouble.",
+      "poster": "https://image.tmdb.org/t/p/w500/qOaOWAk0vtjr4enTUx04cw0zmlV.jpg",
+      "director": "Hal Walker",
+      "year": "1952",
+      "runtime": "91 min",
+      "rating": "Approved",
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Music",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2027-01-01",
+          "tm": "17:00"
+        }
+      ]
+    },
+    {
+      "title": "Il Surpasso",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-28",
+          "tm": "20:45"
+        },
+        {
+          "c": "kingsway",
+          "dt": "2026-12-30",
+          "tm": "20:45"
+        }
+      ]
+    },
+    {
+      "title": "The Executioner El Vergudo",
+      "description": "",
+      "poster": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "c": "kingsway",
+          "dt": "2026-12-29",
+          "tm": "20:45"
         }
       ]
     }
